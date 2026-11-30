@@ -4,9 +4,9 @@ description: このサブセクションでは、[!DNL Quality Patches Tool] （
 feature: Tools and External Services
 role: Admin, Developer
 type: Troubleshooting
-source-git-commit: 41f455b05b7afecd8a476188c3b723a8e02235a4
+source-git-commit: b46bc52dc5a1c8ba561b06eec55ef9590fe8e486
 workflow-type: tm+mt
-source-wordcount: '648'
+source-wordcount: '685'
 ht-degree: 0%
 ---
 # 概要：[!DNL Quality Patches Tool] （QPT） v1.1.86
@@ -35,6 +35,8 @@ QPT v1.1.86には、次のパッチが含まれています。
 1. **[ACP2E-5245](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5245.md)**：最初の注文で同じ住所を使用して配送および請求を行う新規登録のお客様が、次回のチェックアウト時に、その住所が2回表示される問題を修正しました。
 1. **ACP2E-5254**：顧客がリストを開いたときに、キャッシュがクリアされるまで購買リストに追加された製品が表示されない問題を修正します。
 1. **ACP2E-5268**: **[!UICONTROL Enable Frontend Resize]**&#x200B;が&#x200B;**[!UICONTROL No]**&#x200B;に設定されている場合に設定可能な製品の作成が失敗する問題を修正します。
+1. **ACP2E-3752**：多数の製品インポート操作を作成すると、製品インポート処理でエラー`Undefined array key "apply_to"`がスローされる問題を修正します。
+1. **[ACP2E-5280](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)**: カテゴリ権限が有効になっている間にサインインする際にエラーが発生する問題を修正します。
 1. **[ACP2E-3752](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752.md)**：製品のインポート処理で多数の製品インポート操作が作成された場合にエラー&#x200B;*警告：未定義の配列キー「apply_to」*&#x200B;がスローされる問題を修正します。
 1. **ACP2E-5280**: **[!UICONTROL Category Permissions]**&#x200B;が有効になっている間にサインインする際にエラーが発生する問題を修正します。
 1. **ACP2E-5295**：同じプロセスで&#x200B;**[!UICONTROL Inventory]** インデクサーの後に実行すると、並列製品価格のインデックス再作成がエラー`Fail in child process`で失敗する問題を修正します。
