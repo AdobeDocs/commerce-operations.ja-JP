@@ -24,34 +24,29 @@ feature_v2:
     internal-label: Shopping Cart
   - id: a507b1ed-4937-53da-97ae-57d36bd5b9e0
     internal-label: Price Rules
-  - id: bd989d82-1e15-4534-88db-f1f51dd77ffa
-    internal-label: Accounts
   - id: c4f010fa-1478-4300-a88d-706fbc036a7a
     internal-label: APIs and SDKs
   - id: 601e4abe-d9bf-58de-a779-32ed6794dcbe
     internal-label: Data Import/Export
-  - id: c18ed297-2187-4aec-affb-9d9654eca6fc
-    internal-label: Catalog management
-  - id: 125c1f49-aefd-5f34-a252-288937f95f6b
-    internal-label: Marketing Tools
+  - id: e9004f3c-09ae-5d24-acd2-fa0987fdb66e
+    internal-label: Companies
 subfeature_v2:
-  - id: f56d26ed-050b-4fb7-b29b-8e6e994e80a2
-    internal-label: B2B
   - id: e0ca0e7a-9738-48d1-b98b-615468ab4aaf
     internal-label: REST API
-  - id: 618ab558-d6ad-5352-99d6-d5702c6fdf80
-    internal-label: Tools and External Services
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a4dbf587e98e2f2f4a1dcc28e3f1ae11d4ed3f7c
+source-git-commit: d7a9463a2016aa1a7ef650705be88563f74f5e87
 workflow-type: tm+mt
-source-wordcount: '356'
+source-wordcount: '296'
 ht-degree: 0%
 ---
 
@@ -62,16 +57,14 @@ ht-degree: 0%
 QPT v1.1.85には次のパッチが含まれています。
 
 1. **[ACP2E-5075](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075.md)**: カテゴリ条件を持つ固定金額カート価格ルールが、ルールがバンドル親製品のみに一致する場合に、動的価格バンドル製品のすべての子に誤って割引が適用される問題を修正します。
-1. **[ACP2E-4929](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)**：製品の比較ページの属性ラベルに、現在のストアビューではなく、別のストアビューからの翻訳が表示される問題を修正しました。
+1. **[ACP2E-4929](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)**: **[!UICONTROL Compare Products]** ページの属性ラベルに、現在のストアビューではなく、別のストアビューからの翻訳が表示される問題を修正しました。
 1. **[ACP2E-5077](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)**：同時`customerCart`件のGraphQL クエリまたは`POST /V1/carts/mine`件のREST リクエストで、アクティブなカートを持たない顧客に対して、重複したアクティブなカートが作成される問題を修正します。
-1. **ACP2E-5088**：顧客のセッションの有効期限が切れると、顧客の永続的なショッピングカートがクリアされる問題を修正します。
+1. **[ACP2E-5088](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5088.md)**：顧客のセッションの有効期限が切れると、顧客の永続的なショッピングカートがクリアされる問題を修正します。
 1. **[ACP2E-3991](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)**: クライアント IP アドレスが正しく決定されない問題を修正します。
-1. **[ACP2E-5092](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)**：会社プロファイルページと管理者顧客編集ページで、地域なしで保存された会社のアドレスに後でその国に地域が追加された場合にエラーが表示される問題を修正します。
-1. **ACP2E-5124**: **[!UICONTROL Validation Strategy]**&#x200B;が&#x200B;**[!UICONTROL Stop on Error]**&#x200B;に設定されている場合に、検証後に検証結果で&#x200B;**[!UICONTROL Import]** ボタンが引き続き利用できる問題を修正します。
-1. **AC-17456**：管理パネルの&#x200B;**[!UICONTROL Design Configuration]** ページで&#x200B;**[!UICONTROL Global]** スコープを編集すると、PHP 8.4および8.5で&#x200B;*HTTP 500* エラーが返される問題を修正しました。
-1. **ACP2E-5212**: **[!UICONTROL Quick Order]**&#x200B;が`.csv`拡張子で名前変更されたCSV以外のファイルを受け入れる問題を修正します。
-1. **[ACP2E-5300](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)**：管理パネルの注文グリッドで、キーワードが複数のスペース区切りまたはコンマ区切りの注文番号を検索しても、一致する注文が返されない問題を修正しました。
-1. **ACP2E-5354**:REST APIを使用して顧客を更新すると、企業アカウントに関連付けられた顧客が管理者&#x200B;**[!UICONTROL Customers]** グリッドに複数回表示される問題を修正しました。
-1. **ACP2E-5208**：変更がない場合でも、**[!UICONTROL Requisition List]** セクションがすべてのストアフロントページナビゲーションで再読み込みされる問題を修正します。
+1. **[ACP2E-5092](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)**: **[!UICONTROL Company Profile]** ページと管理者顧客編集ページで、地域なしで保存された会社のアドレスに後でその国に地域が追加された場合にエラーが表示される問題を修正します。
+1. **[ACP2E-5124](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)**: **[!UICONTROL Validation Strategy]**&#x200B;が&#x200B;**[!UICONTROL Stop on Error]**&#x200B;に設定されている場合に、検証後に検証結果で&#x200B;**[!UICONTROL Import]** ボタンが引き続き利用できる問題を修正します。
+1. **[AC-17456](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)**：管理者の&#x200B;**[!UICONTROL Design Configuration]** ページで&#x200B;**[!UICONTROL Global]** スコープを編集すると、PHP 8.4および8.5で`HTTP 500` エラーが返される問題を修正します。
+1. **[ACP2E-5212](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5212.md)**: **[!UICONTROL Quick Order]**&#x200B;が`.csv`拡張子で名前変更されたCSV以外のファイルを受け入れる問題を修正します。
+1. **[ACP2E-5300](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)**：管理者&#x200B;**[!UICONTROL Orders]** グリッドで複数のスペース区切りまたはコンマ区切りの注文番号をキーワード検索すると、一致する注文が返されない問題を修正しました。
 
 左側のメニューを使用して、特定のパッチページに移動します。

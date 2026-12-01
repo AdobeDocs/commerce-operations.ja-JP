@@ -4,9 +4,9 @@ user-guide-description: Adobe Commerceで使用できるさまざまなツール
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: a4dbf587e98e2f2f4a1dcc28e3f1ae11d4ed3f7c
+source-git-commit: d7a9463a2016aa1a7ef650705be88563f74f5e87
 workflow-type: tm+mt
-source-wordcount: '11495'
+source-wordcount: '11555'
 ht-degree: 0%
 ---
 
@@ -1100,6 +1100,10 @@ ht-degree: 0%
       - [ACP2E-4741：リンクされた商品を保存すると、カスタムストックを使用して別の商品がストアフロントから非表示になる](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - v1.1.85 {#v1-1-85}
       - [概要： [!DNL Quality Patches Tool]  （QPT） v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5088：顧客セッションの有効期限が切れると、永続的なショッピングカートがクリアされる](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5088.md)
+      - [ACP2E-5124：検証戦略が「エラー時に停止」の場合、検証失敗した検証後に検証結果にインポートボタンが表示される](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)
+      - [AC-17456: PHP 8.4および8.5のデザイン設定ページでグローバルスコープを編集すると、HTTP 500 エラーが発生する](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)
+      - [ACP2E-5212: クイックオーダーでは、CSV以外のファイルを.csv拡張子で名前変更できます](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5212.md)
       - [ACP2E-5300：管理者パネルの注文グリッドのキーワード検索で、複数の注文番号の結果が返されない](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)
       - [ACP2E-5092：国の地域が追加された後、地域のない会社のアドレスがエラーを引き起こす](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)
       - [ACP2E-5075：カテゴリーベースのカート価格ルール超割引動的な価格バンドルの子](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075.md)
