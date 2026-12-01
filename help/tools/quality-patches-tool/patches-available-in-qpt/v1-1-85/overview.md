@@ -49,9 +49,9 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a4dbf587e98e2f2f4a1dcc28e3f1ae11d4ed3f7c
+source-git-commit: 9098bc31c9700adc972b2d6cf50d0ef67c3e6e8b
 workflow-type: tm+mt
-source-wordcount: '356'
+source-wordcount: '359'
 ht-degree: 0%
 ---
 
@@ -68,8 +68,8 @@ QPT v1.1.85には次のパッチが含まれています。
 1. **[ACP2E-3991](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)**: クライアント IP アドレスが正しく決定されない問題を修正します。
 1. **[ACP2E-5092](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)**：会社プロファイルページと管理者顧客編集ページで、地域なしで保存された会社のアドレスに後でその国に地域が追加された場合にエラーが表示される問題を修正します。
 1. **ACP2E-5124**: **[!UICONTROL Validation Strategy]**&#x200B;が&#x200B;**[!UICONTROL Stop on Error]**&#x200B;に設定されている場合に、検証後に検証結果で&#x200B;**[!UICONTROL Import]** ボタンが引き続き利用できる問題を修正します。
-1. **AC-17456**：管理パネルの&#x200B;**[!UICONTROL Design Configuration]** ページで&#x200B;**[!UICONTROL Global]** スコープを編集すると、PHP 8.4および8.5で&#x200B;*HTTP 500* エラーが返される問題を修正しました。
-1. **ACP2E-5212**: **[!UICONTROL Quick Order]**&#x200B;が`.csv`拡張子で名前変更されたCSV以外のファイルを受け入れる問題を修正します。
+1. **[AC-17456](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)**：管理パネルのデザイン設定ページでグローバルスコープを編集すると、PHP 8.4および8.5でHTTP 500 エラーが返される問題を修正しました。
+1. **[ACP2E-5212](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5212.md)**: **[!UICONTROL Quick Order]**&#x200B;が`.csv`拡張子で名前変更されたCSV以外のファイルを受け入れる問題を修正します。
 1. **[ACP2E-5300](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)**：管理パネルの注文グリッドで、キーワードが複数のスペース区切りまたはコンマ区切りの注文番号を検索しても、一致する注文が返されない問題を修正しました。
 1. **ACP2E-5354**:REST APIを使用して顧客を更新すると、企業アカウントに関連付けられた顧客が管理者&#x200B;**[!UICONTROL Customers]** グリッドに複数回表示される問題を修正しました。
 1. **ACP2E-5208**：変更がない場合でも、**[!UICONTROL Requisition List]** セクションがすべてのストアフロントページナビゲーションで再読み込みされる問題を修正します。
