@@ -4,9 +4,9 @@ user-guide-description: Adobe Commerceで使用できるさまざまなツール
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: b3f4fcc7d203c82c7e0e31d927941e7a9da1c1ab
+source-git-commit: a4dbf587e98e2f2f4a1dcc28e3f1ae11d4ed3f7c
 workflow-type: tm+mt
-source-wordcount: '11466'
+source-wordcount: '11495'
 ht-degree: 0%
 ---
 
@@ -1100,6 +1100,8 @@ ht-degree: 0%
       - [ACP2E-4741：リンクされた商品を保存すると、カスタムストックを使用して別の商品がストアフロントから非表示になる](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - v1.1.85 {#v1-1-85}
       - [概要： [!DNL Quality Patches Tool]  （QPT） v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5300：管理者パネルの注文グリッドのキーワード検索で、複数の注文番号の結果が返されない](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)
+      - [ACP2E-5092：国の地域が追加された後、地域のない会社のアドレスがエラーを引き起こす](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)
       - [ACP2E-5075：カテゴリーベースのカート価格ルール超割引動的な価格バンドルの子](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075.md)
       - [ACP2E-5077：同時customerCart GraphQL クエリまたはPOST /V1/carts/mine REST リクエストでアクティブなカートが重複する](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)
       - [ACP2E-3991：クライアント IP アドレスが正しく判断されない](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)

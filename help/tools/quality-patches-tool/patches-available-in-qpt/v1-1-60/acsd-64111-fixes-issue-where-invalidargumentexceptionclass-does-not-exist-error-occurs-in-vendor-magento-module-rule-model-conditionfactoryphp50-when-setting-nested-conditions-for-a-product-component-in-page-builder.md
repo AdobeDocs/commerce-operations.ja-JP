@@ -1,24 +1,21 @@
 ---
-title: 'ACSD-64111:  [!DNL Page Builder]で製品コンポーネントのネストされた条件を設定する際の*InvalidArgumentException: Class does not exist* エラーを修正しました'
+title: 'ACSD-64111: [!DNL Page Builder]で製品コンポーネントのネストされた条件を設定する際の*InvalidArgumentException: Class does not exist* エラーを修正しました'
 description: ACSD-64111 パッチを適用して、Page Builderで製品ウィジェット条件に条件の組み合わせを追加すると、クラスがvendor/magento/module-rule/Model/ConditionFactory.phpに存在しないため、InvalidArgumentExceptionがスローされるAdobe Commerceの問題を修正します。
 feature: Products, Page Builder
 role: Admin, Developer
 exl-id: dc39c65b-fb78-4105-b0e8-92a78b49adaf
 type: Troubleshooting
-source-git-commit: 4266dbeca837bc62e5a76b2ef22b065a3452e088
+source-git-commit: 4e4eca3fd920327645823f94f8ab072a7599e9ab
 workflow-type: tm+mt
-source-wordcount: '406'
+source-wordcount: '398'
 ht-degree: 0%
-
 ---
-
 # ACSD-64111: [!DNL Page Builder]の製品コンポーネントにネストされた条件を設定する際に、*InvalidArgumentException: Class does not exist* エラーが修正されました
 
 ACSD-64111 パッチは、[!DNL Page Builder]で製品コンポーネントのネストされた条件を設定する際に`vendor/magento/module-rule/Model/ConditionFactory.php:50`で&#x200B;*InvalidArgumentException: Class does not exist* エラーが発生する問題を修正します。 このパッチは、[[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.60がインストールされている場合に利用できます。 パッチ IDはACSD-64111です。 この問題は、Adobe Commerce 2.4.8で修正される予定です。
 
 ## 影響を受ける製品とバージョン
 
-**パッチはAdobe Commerceのバージョン**&#x200B;用に作成されました
 
 * Adobe Commerce（すべてのデプロイメント方法） 2.4.6-p8
 
