@@ -44,9 +44,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: d7a9463a2016aa1a7ef650705be88563f74f5e87
+source-git-commit: 9c355c2f4db63865cdba7fe5a65257456598a2f4
 workflow-type: tm+mt
-source-wordcount: '296'
+source-wordcount: '347'
 ht-degree: 0%
 ---
 
@@ -56,6 +56,8 @@ ht-degree: 0%
 
 QPT v1.1.85には次のパッチが含まれています。
 
+1. **[ACP2E-5354](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5354.md)**:REST APIを使用して顧客を更新すると、会社アカウントに関連付けられた顧客が管理者顧客グリッドに複数回表示される問題を修正します。
+1. **ACP2E-5208**：変更がない場合でも、**[!UICONTROL Requisition List]** セクションがすべてのストアフロントページナビゲーションで再読み込みされる問題を修正します。
 1. **[ACP2E-5075](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075.md)**: カテゴリ条件を持つ固定金額カート価格ルールが、ルールがバンドル親製品のみに一致する場合に、動的価格バンドル製品のすべての子に誤って割引が適用される問題を修正します。
 1. **[ACP2E-4929](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)**: **[!UICONTROL Compare Products]** ページの属性ラベルに、現在のストアビューではなく、別のストアビューからの翻訳が表示される問題を修正しました。
 1. **[ACP2E-5077](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)**：同時`customerCart`件のGraphQL クエリまたは`POST /V1/carts/mine`件のREST リクエストで、アクティブなカートを持たない顧客に対して、重複したアクティブなカートが作成される問題を修正します。
