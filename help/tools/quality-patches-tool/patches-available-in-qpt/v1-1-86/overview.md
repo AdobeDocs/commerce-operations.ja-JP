@@ -46,7 +46,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a1a7812dc03a66d401e0fc23923bcf055cf70586
+source-git-commit: c5a467bfad3f5eb4e05cfbeb2a8f311e76675cca
 workflow-type: tm+mt
 source-wordcount: '655'
 ht-degree: 0%
@@ -72,7 +72,7 @@ QPT v1.1.86には、次のパッチが含まれています。
 1. **[ACP2E-5185](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185.md)**: カテゴリ ツリー内のカテゴリを移動すると、「カテゴリの移動エラーがありました」というエラーが表示される問題を修正します。また、ストアでURLの書き換えが多い場合に完了するのに数分かかります。
 1. **[ACP2E-4191](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-4191.md)**: EAV タイプと属性のキャッシュが無効になっている場合に、特定のREST API リクエストが無限ループに入る問題を修正しました。
 1. **[ACP2E-4973](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-4973.md)**: **[!UICONTROL In-Store Delivery]**&#x200B;から別の配信方法に切り替えても、関連付けられているストア アドレスがカートからクリアされない問題を修正します。
-1. **ACP2E-5221**：多くのストアと顧客グループを含むインストールで&#x200B;**[!UICONTROL Quick Order]**&#x200B;が有効になっている場合、**[!UICONTROL Catalog Product Permissions]** インデクサーが大幅に長くなる問題を修正します。
+1. **[ACP2E-5221](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)**：多くのストアと顧客グループを含むインストールで&#x200B;**[!UICONTROL Quick Order]**&#x200B;が有効になっている場合、**[!UICONTROL Catalog Product Permissions]** インデクサーが大幅に長くなる問題を修正します。
 1. **[ACP2E-5248](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5248.md)**: PHP 8.5で&#x200B;**[!UICONTROL Add Product]** ページを開くときに&#x200B;**[!UICONTROL Edit Product Status]**&#x200B;権限のない管理者ユーザーが&#x200B;*nullを配列オフセット*&#x200B;の非推奨エラーとして表示する問題を修正しました。
 1. **[ACP2E-5245](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5245.md)**：最初の注文で同じ住所を使用して配送および請求を行う新規登録のお客様が、次回のチェックアウト時に、その住所が2回表示される問題を修正しました。
 1. **ACP2E-5254**：顧客がリストを開いたときに、キャッシュがクリアされるまで、購買リストに追加された製品が表示されない問題を修正します。
