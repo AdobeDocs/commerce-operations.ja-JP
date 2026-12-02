@@ -4,9 +4,9 @@ user-guide-description: Adobe Commerceで使用できるさまざまなツール
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: d7a9463a2016aa1a7ef650705be88563f74f5e87
+source-git-commit: 9c355c2f4db63865cdba7fe5a65257456598a2f4
 workflow-type: tm+mt
-source-wordcount: '11555'
+source-wordcount: '11571'
 ht-degree: 0%
 ---
 
@@ -1100,6 +1100,7 @@ ht-degree: 0%
       - [ACP2E-4741：リンクされた商品を保存すると、カスタムストックを使用して別の商品がストアフロントから非表示になる](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - v1.1.85 {#v1-1-85}
       - [概要： [!DNL Quality Patches Tool]  （QPT） v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5354:REST APIの更新後、Admin Customers グリッドに会社アカウント顧客が複数回表示される](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5354.md)
       - [ACP2E-5088：顧客セッションの有効期限が切れると、永続的なショッピングカートがクリアされる](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5088.md)
       - [ACP2E-5124：検証戦略が「エラー時に停止」の場合、検証失敗した検証後に検証結果にインポートボタンが表示される](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)
       - [AC-17456: PHP 8.4および8.5のデザイン設定ページでグローバルスコープを編集すると、HTTP 500 エラーが発生する](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)
