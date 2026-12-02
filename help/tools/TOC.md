@@ -4,9 +4,9 @@ user-guide-description: Adobe Commerceで使用できるさまざまなツール
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 9c355c2f4db63865cdba7fe5a65257456598a2f4
+source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
 workflow-type: tm+mt
-source-wordcount: '11571'
+source-wordcount: '11666'
 ht-degree: 0%
 ---
 
@@ -1100,6 +1100,7 @@ ht-degree: 0%
       - [ACP2E-4741：リンクされた商品を保存すると、カスタムストックを使用して別の商品がストアフロントから非表示になる](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - v1.1.85 {#v1-1-85}
       - [概要： [!DNL Quality Patches Tool]  （QPT） v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5208：すべてのストアフロントページナビゲーションで、リクエストリストセクションが変更なしで再読み込みされる](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5208.md)
       - [ACP2E-5354:REST APIの更新後、Admin Customers グリッドに会社アカウント顧客が複数回表示される](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5354.md)
       - [ACP2E-5088：顧客セッションの有効期限が切れると、永続的なショッピングカートがクリアされる](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5088.md)
       - [ACP2E-5124：検証戦略が「エラー時に停止」の場合、検証失敗した検証後に検証結果にインポートボタンが表示される](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)
@@ -1113,6 +1114,11 @@ ht-degree: 0%
       - [ACP2E-4929：製品の比較ページの属性ラベルに、現在のストアビューではなく別のストアビューからの翻訳が表示される](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [概要： [!DNL Quality Patches Tool]  （QPT） v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5254：お客様がリストを開くと、キャッシュがクリアされるまで、購買リストに追加された製品が表示されない](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)
+      - [ACP2E-5094: MAGENTO_DC_*環境変数が設定されている場合、ページの読み込みが遅くなる](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)
+      - [ACP2E-5221：多くのストアと顧客グループを含むインストールでクイックオーダーを有効にすると、カタログ製品権限インデクサーが長くなります](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)
+      - [ACP2E-5185：ストアに多数のURL書き換えがある場合、カテゴリーツリー内のカテゴリの移動にエラーが表示されるか、数分かかります](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185.md)
+      - [ACP2E-5146：特定のweb サイトに制限された管理者ユーザーは、顧客が同じIDを持つ場合、顧客を削除できません](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5146.md)
       - [ACP2E-5280：カテゴリ権限が有効になっている場合、ログイン時にエラーが発生する](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)
       - [ACP2E-5248: **[!UICONTROL Edit Product Status]**&#x200B;権限のない管理者ユーザーが、PHP 8.5の&#x200B;**[!UICONTROL Add Product]** ページで非推奨エラーを確認する](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5248.md)
       - [ACP2E-5425：同じ注文に対して重複した注文確認メールを顧客が受信する](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5425.md)
