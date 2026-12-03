@@ -4,9 +4,9 @@ user-guide-description: Adobe Commerceで使用できるさまざまなツール
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: a3e881f9d27e1075d8ed830a6f6164ce34741ad8
+source-git-commit: fe210a5f1afc3ddc69146f2dd1332cc16cb25bec
 workflow-type: tm+mt
-source-wordcount: '11684'
+source-wordcount: '11739'
 ht-degree: 0%
 ---
 
@@ -1116,6 +1116,9 @@ ht-degree: 0%
       - [ACP2E-4929：製品の比較ページの属性ラベルに、現在のストアビューではなく別のストアビューからの翻訳が表示される](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [概要： [!DNL Quality Patches Tool]  （QPT） v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5295：在庫インデクサーの後で実行すると、並列製品価格のインデックス再作成が失敗し、子プロセスエラーが発生する](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)
+      - [ACP2E-5057: カタログの価格範囲がWeb サイトに設定されている場合、GraphQLはWeb サイトの価格ではなくグローバルバンドルオプションの価格を返します](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)
+      - [ACP2E-5333：合計注文数の条件を使用して顧客セグメントを更新すると、「オペレーターではない」という不明なオペレーターエラーが発生する](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333.md)
       - [ACP2E-5254：お客様がリストを開くと、キャッシュがクリアされるまで、購買リストに追加された製品が表示されない](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)
       - [ACP2E-5094: MAGENTO_DC_*環境変数が設定されている場合、ページの読み込みが遅くなる](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)
       - [ACP2E-5221：多くのストアと顧客グループを含むインストールでクイックオーダーを有効にすると、カタログ製品権限インデクサーが長くなります](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)
