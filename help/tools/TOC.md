@@ -4,9 +4,9 @@ user-guide-description: Adobe Commerceで使用できるさまざまなツール
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
+source-git-commit: a3e881f9d27e1075d8ed830a6f6164ce34741ad8
 workflow-type: tm+mt
-source-wordcount: '11666'
+source-wordcount: '11684'
 ht-degree: 0%
 ---
 
@@ -55,7 +55,9 @@ ht-degree: 0%
   - [[!DNL Quality Patches Tool]：品質パッチ用のセルフサービスツール](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)
   - [[!DNL Quality Patches Tool]: パッチの検索](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ja){target="_blank"}
   - [使用状況](quality-patches-tool/usage.md)
-  - [リリースノート](quality-patches-tool/release-notes.md)
+  - 品質パッチツールのリリースノート {#quality-patches-tool-release-notes}
+    - [品質パッチツール v1.1.0-1.1.X リリースノート](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
+    - [品質パッチツール v1.0.3-1.0.26 リリースノート &#x200B;](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
   - 品質パッチツールで使用可能なパッチ {#patches-available-in-qpt}
     - [概要](quality-patches-tool/patches-available-in-qpt/patches-available-in-qpt-tool-overview.md)
     - v1.1.0 {#v1-1-0}

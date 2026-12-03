@@ -20,9 +20,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 28065887dc2539b1e594792cbbff3bfff146163a
+source-git-commit: a3013213045d429e3534415b035c1967d5f57d72
 workflow-type: tm+mt
-source-wordcount: '445'
+source-wordcount: '456'
 ht-degree: 0%
 ---
 # Quality Patches ToolでAdobe Commerceの問題が発生した場合のパッチの確認
@@ -72,5 +72,7 @@ Adobe Commerce向けCloud > パッチを適用[&#128279;](https://experienceleag
 
 ## 関連トピックス
 
-* 開発者ドキュメントの[品質パッチツールのリリースノート &#x200B;](/help/tools/quality-patches-tool/release-notes.md)。
+* 品質パッチツールのリリースノート {#quality-patches-tool-release-notes}
+  * [品質パッチツール v1.0.3-1.0.26 リリースノート](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
+  * [品質パッチツール v1.1.0-1.1.X リリースノート](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
 * [Adobe サポートとツール ガイド _の_ Adobe](https://experienceleague.adobe.com/ja/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/how-to-apply-a-composer-patch-provided-by-magento)が提供するコンポーザーのパッチを適用する方法。
