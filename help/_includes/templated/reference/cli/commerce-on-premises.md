@@ -1,9 +1,8 @@
 ---
 source-git-commit: 44f5debe62afeb55d301a769ca8a3af957e5b6fd
 workflow-type: tm+mt
-source-wordcount: '9246'
-ht-degree: 1%
-
+source-wordcount: '9453'
+ht-degree: 3%
 ---
 # bin/magento （Adobe Commerce オンプレミス）
 
@@ -409,7 +408,7 @@ bin/magento admin:user:create [--admin-user ADMIN-USER] [--admin-password ADMIN-
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -2021,7 +2020,7 @@ bin/magento indexer:status [<index>...]
 bin/magento info:adminuri
 ```
 
-Magento管理者URIを表示します
+Magento管理者URIを表示
 
 ### オプション
 
@@ -2060,7 +2059,7 @@ bin/magento info:currency:list
 bin/magento info:dependencies:show-framework [-o|--output OUTPUT]
 ```
 
-Magento frameworkへの依存関係の数を表示します
+Magento フレームワークへの依存関係の数を表示します
 
 ### オプション
 
@@ -2271,7 +2270,7 @@ bin/magento maintenance:allow-ips [--none] [--add] [--magento-init-params MAGENT
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -2297,7 +2296,7 @@ bin/magento maintenance:disable [--ip IP] [--magento-init-params MAGENTO-INIT-PA
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -2323,7 +2322,7 @@ bin/magento maintenance:enable [--ip IP] [--magento-init-params MAGENTO-INIT-PAR
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -2342,7 +2341,7 @@ bin/magento maintenance:status [--magento-init-params MAGENTO-INIT-PARAMS]
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -2430,7 +2429,7 @@ bin/magento module:disable [-f|--force] [--all] [-c|--clear-static-content] [--m
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -2479,7 +2478,7 @@ bin/magento module:enable [-f|--force] [--all] [-c|--clear-static-content] [--ma
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -2521,7 +2520,7 @@ bin/magento module:status [--enabled] [--disabled] [--magento-init-params MAGENT
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -2593,7 +2592,7 @@ Composerによってインストールされたモジュールをアンインス
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -3178,7 +3177,7 @@ Magento アプリケーションのコードベース、メディア、データ
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -4084,7 +4083,7 @@ Redis サーバーユーザー
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -4103,7 +4102,7 @@ DB内のデータのインストールとアップグレード
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -4231,7 +4230,7 @@ bin/magento setup:db-schema:add-slave [--host HOST] [--dbname DBNAME] [--usernam
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -4288,7 +4287,7 @@ bin/magento setup:db-schema:split-quote [--host HOST] [--dbname DBNAME] [--usern
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -4345,7 +4344,7 @@ Sales DB ユーザーパスワード
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -4371,7 +4370,7 @@ DB スキーマのインストールとアップグレード
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -4390,7 +4389,7 @@ DB スキーマまたはデータをアップグレードする必要がある�
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -5529,7 +5528,7 @@ Magentoのインタラクティブなインストール
 
 #### `--safe-mode`
 
-Magentoを安全にインストールし、列の削除などの破壊的な操作にダンプを追加
+列の削除などの破壊的な操作にダンプが存在するMagentoの安全なインストール
 
 - 値を受け入れる
 
@@ -5541,14 +5540,14 @@ Magentoを安全にインストールし、列の削除などの破壊的な操�
 
 #### `--dry-run`
 
-Magento インストールはドライランモードで実行されます
+Magentoのインストールはドライランモードで実行されます
 
 - 既定：`false`
 - 値を受け入れる
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -5587,7 +5586,7 @@ bin/magento setup:performance:generate-fixtures [-s|--skip-reindex] [--] <profil
 bin/magento setup:rollback [-c|--code-file CODE-FILE] [-m|--media-file MEDIA-FILE] [-d|--db-file DB-FILE] [--magento-init-params MAGENTO-INIT-PARAMS]
 ```
 
-Magento アプリケーションのコードベース、メディア、データベースをロールバックします
+Magento アプリケーションのコードベース、メディア、データベースをロールバック
 
 ### オプション
 
@@ -5613,7 +5612,7 @@ var/backups内のdb バックアップファイルのベースネーム
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -5868,7 +5867,7 @@ Magento管理者URLとフォームで「セキュリティキー」機能を使�
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -5887,7 +5886,7 @@ Magento アプリケーションをアンインストールします
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -5898,7 +5897,7 @@ Magento アプリケーションをアンインストールします
 bin/magento setup:upgrade [--keep-generated] [--convert-old-scripts [CONVERT-OLD-SCRIPTS]] [--safe-mode [SAFE-MODE]] [--data-restore [DATA-RESTORE]] [--dry-run [DRY-RUN]] [--magento-init-params MAGENTO-INIT-PARAMS]
 ```
 
-Magento アプリケーション、DB データ、スキーマをアップグレードします
+Magento アプリケーション、DB データ、スキーマをアップグレード
 
 ### オプション
 
@@ -5920,7 +5919,7 @@ Magento アプリケーション、DB データ、スキーマをアップグレ
 
 #### `--safe-mode`
 
-Magentoを安全にインストールし、列の削除などの破壊的な操作にダンプを追加
+列の削除などの破壊的な操作にダンプが存在するMagentoの安全なインストール
 
 - 値を受け入れる
 
@@ -5932,14 +5931,14 @@ Magentoを安全にインストールし、列の削除などの破壊的な操�
 
 #### `--dry-run`
 
-Magento インストールはドライランモードで実行されます
+Magentoのインストールはドライランモードで実行されます
 
 - 既定：`false`
 - 値を受け入れる
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -6093,7 +6092,7 @@ bin/magento theme:uninstall [--backup-code] [-c|--clear-static-content] [--] <th
 
 #### `theme`
 
-テーマのパス。 テーマパスは、エリア/ベンダー/名前のフルパスとして指定する必要があります。 例えば、フロントエンド/Magento/blankなどです
+テーマのパス。 テーマパスは、エリア/ベンダー/名前のフルパスとして指定する必要があります。 frontend/Magento/blankのように指定します
 
 - 既定：`[]`
 - 必須
