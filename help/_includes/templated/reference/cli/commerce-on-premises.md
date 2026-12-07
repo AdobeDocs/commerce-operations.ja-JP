@@ -1,9 +1,8 @@
 ---
 source-git-commit: 44f5debe62afeb55d301a769ca8a3af957e5b6fd
 workflow-type: tm+mt
-source-wordcount: '9246'
-ht-degree: 1%
-
+source-wordcount: '9453'
+ht-degree: 3%
 ---
 # bin/magento （Adobe Commerce オンプレミス）
 
@@ -20,13 +19,13 @@ ht-degree: 1%
 
 ## 一般
 
-カスタム CLI コマンドを追加するには、[&#x200B; 「CLI コマンドを追加」 &#x200B;](https://developer.adobe.com/commerce/php/development/cli-commands/) ガイドを使用します。
+カスタム CLI コマンドを追加するには、[ 「CLI コマンドを追加」 ](https://developer.adobe.com/commerce/php/development/cli-commands/) ガイドを使用します。
 
-完全なコマンド名の代わりにショートカットを使用して、`bin/magento`個のCLI コマンドを呼び出すことができます。 例えば、`bin/magento s:up`、`bin/magento s:upg`を使用して`bin/magento setup:upgrade`を呼び出すことができます。 任意のCLI コマンドでショートカットを使用する方法については、[&#x200B; ショートカット構文](https://symfony.com/doc/current/components/console/usage.html#shortcut-syntax)を参照してください。
+完全なコマンド名の代わりにショートカットを使用して、`bin/magento`個のCLI コマンドを呼び出すことができます。 例えば、`bin/magento s:up`、`bin/magento s:upg`を使用して`bin/magento setup:upgrade`を呼び出すことができます。 任意のCLI コマンドでショートカットを使用する方法については、[ ショートカット構文](https://symfony.com/doc/current/components/console/usage.html#shortcut-syntax)を参照してください。
 
 このリファレンスドキュメントは、アプリケーションのソースコードから生成されます。 ドキュメントを変更するには、を開きます
 関連する[codebase](https://github.com/magento) リポジトリ内の対応するコマンドに対するプルリクエスト。 を参照
-詳細については、[&#x200B; コードの投稿](https://developer.adobe.com/commerce/contributor/guides/code-contributions/)を参照してください。
+詳細については、[ コードの投稿](https://developer.adobe.com/commerce/contributor/guides/code-contributions/)を参照してください。
 
 ### グローバルオプション
 
@@ -95,7 +94,7 @@ bin/magento _complete [-s|--shell SHELL] [-i|--input INPUT] [-c|--current CURREN
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--shell`, `-s`
 
@@ -174,7 +173,7 @@ Add this to the end of your shell configuration file (e.g. "~/.bashrc"):
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--debug`
 
@@ -214,7 +213,7 @@ To display the list of available commands, please use the list command.
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--format`
 
@@ -265,7 +264,7 @@ It's also possible to get raw list of commands (useful for embedding command run
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--raw`
 
@@ -299,7 +298,7 @@ Adobe IMSモジュールを無効にする
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `admin:adobe-ims:enable`
@@ -312,7 +311,7 @@ Adobe IMSモジュールを有効にします。
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--organization-id`, `-o`
 
@@ -349,7 +348,7 @@ Adobe IMSモジュール設定の情報
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `admin:adobe-ims:status`
@@ -362,7 +361,7 @@ Adobe IMSモジュールのステータス
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `admin:user:create`
@@ -375,7 +374,7 @@ bin/magento admin:user:create [--admin-user ADMIN-USER] [--admin-password ADMIN-
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--admin-user`
 
@@ -409,7 +408,7 @@ bin/magento admin:user:create [--admin-user ADMIN-USER] [--admin-password ADMIN-
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -438,7 +437,7 @@ To unlock:
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `app:config:dump`
@@ -460,7 +459,7 @@ bin/magento app:config:dump [<config-types>...]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `app:config:import`
@@ -473,7 +472,7 @@ bin/magento app:config:import
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `app:config:status`
@@ -486,7 +485,7 @@ bin/magento app:config:status
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `braintree:migrate`
@@ -499,7 +498,7 @@ Magento 1 データベースからのストアド カードの移行
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--host`
 
@@ -545,7 +544,7 @@ bin/magento cache:clean [--bootstrap BOOTSTRAP] [--] [<types>...]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--bootstrap`
 
@@ -564,7 +563,7 @@ Clean Payment Services Merchant scopes cache
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `cache:disable`
@@ -586,7 +585,7 @@ bin/magento cache:disable [--bootstrap BOOTSTRAP] [--] [<types>...]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--bootstrap`
 
@@ -614,7 +613,7 @@ bin/magento cache:enable [--bootstrap BOOTSTRAP] [--] [<types>...]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--bootstrap`
 
@@ -642,7 +641,7 @@ bin/magento cache:flush [--bootstrap BOOTSTRAP] [--] [<types>...]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--bootstrap`
 
@@ -661,7 +660,7 @@ bin/magento cache:status [--bootstrap BOOTSTRAP]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--bootstrap`
 
@@ -680,7 +679,7 @@ bin/magento catalog:images:resize [-a|--async] [--skip_hidden_images]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--async`, `-a`
 
@@ -707,7 +706,7 @@ bin/magento catalog:product:attributes:cleanup
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `cms:wysiwyg:restrict`
@@ -728,7 +727,7 @@ y\n
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `config:sensitive:set`
@@ -752,7 +751,7 @@ group/section/field_nameの例の設定パス
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--interactive`, `-i`
 
@@ -801,7 +800,7 @@ section/group/field_name形式の設定パス
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--scope`
 
@@ -854,7 +853,7 @@ bin/magento config:show [--scope [SCOPE]] [--scope-code [SCOPE-CODE]] [--] [<pat
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--scope`
 
@@ -881,7 +880,7 @@ bin/magento cron:install [-f|--force] [-d|--non-optional]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--force`, `-f`
 
@@ -908,7 +907,7 @@ crontabからタスクを削除します
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `cron:run`
@@ -921,7 +920,7 @@ bin/magento cron:run [--group GROUP] [--exclude-group [EXCLUDE-GROUP]] [--bootst
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--group`
 
@@ -953,7 +952,7 @@ bin/magento customer:hash:upgrade
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `deploy:mode:set`
@@ -974,7 +973,7 @@ bin/magento deploy:mode:set [-s|--skip-compilation] [--] <mode>
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--skip-compilation`, `-s`
 
@@ -994,7 +993,7 @@ bin/magento deploy:mode:show
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `dev:di:info`
@@ -1020,7 +1019,7 @@ bin/magento dev:di:info <class> [<area>]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `dev:email:newsletter-compatibility-check`
@@ -1033,7 +1032,7 @@ bin/magento dev:email:newsletter-compatibility-check
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `dev:email:override-compatibility-check`
@@ -1046,7 +1045,7 @@ bin/magento dev:email:override-compatibility-check
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `dev:profiler:disable`
@@ -1059,7 +1058,7 @@ bin/magento dev:profiler:disable
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `dev:profiler:enable`
@@ -1078,7 +1077,7 @@ bin/magento dev:profiler:enable [<type>]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `dev:query-log:disable`
@@ -1091,7 +1090,7 @@ DB クエリログを無効にする
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `dev:query-log:enable`
@@ -1104,7 +1103,7 @@ DB クエリログを有効にする
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--include-all-queries`
 
@@ -1155,7 +1154,7 @@ bin/magento dev:source-theme:deploy [--type TYPE] [--locale LOCALE] [--area AREA
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--type`
 
@@ -1196,7 +1195,7 @@ bin/magento dev:template-hints:disable
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `dev:template-hints:enable`
@@ -1209,7 +1208,7 @@ bin/magento dev:template-hints:enable
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `dev:template-hints:status`
@@ -1222,7 +1221,7 @@ bin/magento dev:template-hints:status
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `dev:tests:run`
@@ -1243,7 +1242,7 @@ bin/magento dev:tests:run [-c|--arguments ARGUMENTS] [--] [<type>]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--arguments`, `-c`
 
@@ -1271,7 +1270,7 @@ IDEでXMLをハイライト表示するための*.xsd マッピングへのURN �
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--ide`
 
@@ -1306,7 +1305,7 @@ XML ファイルに適用されるXSL スタイルシートへのパス
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--overwrite`, `-o`
 
@@ -1335,7 +1334,7 @@ bin/magento downloadable:domains:add [<domains>...]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `downloadable:domains:remove`
@@ -1357,7 +1356,7 @@ bin/magento downloadable:domains:remove [<domains>...]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `downloadable:domains:show`
@@ -1370,7 +1369,7 @@ bin/magento downloadable:domains:show
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `encryption:data:list-re-encryptors`
@@ -1383,7 +1382,7 @@ bin/magento encryption:data:list-re-encryptors
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `encryption:data:re-encrypt`
@@ -1405,7 +1404,7 @@ bin/magento encryption:data:re-encrypt [<encryptors>...]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `encryption:key:change`
@@ -1418,7 +1417,7 @@ env.php ファイル内の暗号化キーを変更します。
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--key`, `-k`
 
@@ -1437,7 +1436,7 @@ bin/magento encryption:payment-data:update
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `events:create-event-provider`
@@ -1450,7 +1449,7 @@ bin/magento events:create-event-provider [--label [LABEL]] [--description [DESCR
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--label`
 
@@ -1475,7 +1474,7 @@ bin/magento events:generate:module
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `events:info`
@@ -1496,7 +1495,7 @@ bin/magento events:info [--depth [DEPTH]] [--] <event-code>
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--depth`
 
@@ -1516,7 +1515,7 @@ bin/magento events:list
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `events:list:all`
@@ -1537,7 +1536,7 @@ bin/magento events:list:all <module_name>
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `events:metadata:populate`
@@ -1550,7 +1549,7 @@ bin/magento events:metadata:populate
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `events:provider:info`
@@ -1563,7 +1562,7 @@ bin/magento events:provider:info [--provider-id [PROVIDER-ID]]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--provider-id`
 
@@ -1582,7 +1581,7 @@ App Builder プロジェクト内のイベント登録のリスト
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--provider-id`
 
@@ -1609,7 +1608,7 @@ bin/magento events:subscribe [-f|--force] [--fields FIELDS] [--parent PARENT] [-
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--force`, `-f`
 
@@ -1676,7 +1675,7 @@ bin/magento events:sync-events-metadata [-d|--delete]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--delete`, `-d`
 
@@ -1704,7 +1703,7 @@ bin/magento events:unsubscribe <event-code>
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `i18n:collect-phrases`
@@ -1723,7 +1722,7 @@ bin/magento i18n:collect-phrases [-o|--output OUTPUT] [-m|--magento] [--] [<dire
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--output`, `-o`
 
@@ -1764,7 +1763,7 @@ bin/magento i18n:pack [-m|--mode MODE] [-d|--allow-duplicates] [--] <source> <lo
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--mode`, `-m`
 
@@ -1802,7 +1801,7 @@ bin/magento i18n:uninstall [-b|--backup-code] [--] <package>...
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--backup-code`, `-b`
 
@@ -1822,7 +1821,7 @@ bin/magento indexer:info
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `indexer:reindex`
@@ -1844,7 +1843,7 @@ bin/magento indexer:reindex [<index>...]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `indexer:reset`
@@ -1866,7 +1865,7 @@ bin/magento indexer:reset [<index>...]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `indexer:set-dimensions-mode`
@@ -1890,7 +1889,7 @@ bin/magento indexer:set-dimensions-mode [<indexer> [<mode>]]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `indexer:set-mode`
@@ -1917,7 +1916,7 @@ bin/magento indexer:set-mode [<mode> [<index>...]]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `indexer:set-status`
@@ -1946,7 +1945,7 @@ bin/magento indexer:set-status <status> [<index>...]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `indexer:show-dimensions-mode`
@@ -1968,7 +1967,7 @@ bin/magento indexer:show-dimensions-mode [<indexer>...]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `indexer:show-mode`
@@ -1990,7 +1989,7 @@ bin/magento indexer:show-mode [<index>...]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `indexer:status`
@@ -2012,7 +2011,7 @@ bin/magento indexer:status [<index>...]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `info:adminuri`
@@ -2021,11 +2020,11 @@ bin/magento indexer:status [<index>...]
 bin/magento info:adminuri
 ```
 
-Magento管理者URIを表示します
+Magento管理者URIを表示
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `info:backups:list`
@@ -2038,7 +2037,7 @@ bin/magento info:backups:list
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `info:currency:list`
@@ -2051,7 +2050,7 @@ bin/magento info:currency:list
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `info:dependencies:show-framework`
@@ -2060,11 +2059,11 @@ bin/magento info:currency:list
 bin/magento info:dependencies:show-framework [-o|--output OUTPUT]
 ```
 
-Magento frameworkへの依存関係の数を表示します
+Magento フレームワークへの依存関係の数を表示します
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--output`, `-o`
 
@@ -2084,7 +2083,7 @@ bin/magento info:dependencies:show-modules [-o|--output OUTPUT]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--output`, `-o`
 
@@ -2104,7 +2103,7 @@ bin/magento info:dependencies:show-modules-circular [-o|--output OUTPUT]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--output`, `-o`
 
@@ -2124,7 +2123,7 @@ bin/magento info:language:list
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `info:timezone:list`
@@ -2137,7 +2136,7 @@ bin/magento info:timezone:list
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `inventory:reservation:create-compensations`
@@ -2159,7 +2158,7 @@ bin/magento inventory:reservation:create-compensations [-r|--raw] [--] [<compens
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--raw`, `-r`
 
@@ -2179,7 +2178,7 @@ bin/magento inventory:reservation:list-inconsistencies [-c|--complete-orders] [-
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--complete-orders`, `-c`
 
@@ -2231,7 +2230,7 @@ bin/magento inventory-geonames:import <countries>...
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `maintenance:allow-ips`
@@ -2253,7 +2252,7 @@ bin/magento maintenance:allow-ips [--none] [--add] [--magento-init-params MAGENT
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--none`
 
@@ -2271,7 +2270,7 @@ bin/magento maintenance:allow-ips [--none] [--add] [--magento-init-params MAGENT
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -2286,7 +2285,7 @@ bin/magento maintenance:disable [--ip IP] [--magento-init-params MAGENTO-INIT-PA
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--ip`
 
@@ -2297,7 +2296,7 @@ bin/magento maintenance:disable [--ip IP] [--magento-init-params MAGENTO-INIT-PA
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -2312,7 +2311,7 @@ bin/magento maintenance:enable [--ip IP] [--magento-init-params MAGENTO-INIT-PAR
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--ip`
 
@@ -2323,7 +2322,7 @@ bin/magento maintenance:enable [--ip IP] [--magento-init-params MAGENTO-INIT-PAR
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -2338,11 +2337,11 @@ bin/magento maintenance:status [--magento-init-params MAGENTO-INIT-PARAMS]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -2357,7 +2356,7 @@ bin/magento media-content:sync
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `media-gallery:sync`
@@ -2370,7 +2369,7 @@ bin/magento media-gallery:sync
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `module:config:status`
@@ -2383,7 +2382,7 @@ bin/magento module:config:status
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `module:disable`
@@ -2405,7 +2404,7 @@ bin/magento module:disable [-f|--force] [--all] [-c|--clear-static-content] [--m
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--force`, `-f`
 
@@ -2430,7 +2429,7 @@ bin/magento module:disable [-f|--force] [--all] [-c|--clear-static-content] [--m
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -2454,7 +2453,7 @@ bin/magento module:enable [-f|--force] [--all] [-c|--clear-static-content] [--ma
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--force`, `-f`
 
@@ -2479,7 +2478,7 @@ bin/magento module:enable [-f|--force] [--all] [-c|--clear-static-content] [--ma
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -2503,7 +2502,7 @@ bin/magento module:status [--enabled] [--disabled] [--magento-init-params MAGENT
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--enabled`
 
@@ -2521,7 +2520,7 @@ bin/magento module:status [--enabled] [--disabled] [--magento-init-params MAGENT
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -2547,7 +2546,7 @@ Composerによってインストールされたモジュールをアンインス
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--remove-data`, `-r`
 
@@ -2593,7 +2592,7 @@ Composerによってインストールされたモジュールをアンインス
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -2633,7 +2632,7 @@ New Relicでのデプロイメントマーカーの作成（v2 RESTとNerdGraph�
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--commit`, `-c`
 
@@ -2668,7 +2667,7 @@ This command shows list of MessageQueue consumers.
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `queue:consumers:restart`
@@ -2685,7 +2684,7 @@ Command put poison pill for MessageQueue consumers and force to restart them aft
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `queue:consumers:start`
@@ -2738,7 +2737,7 @@ To define the number of processes per consumer:
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--max-messages`
 
@@ -2788,7 +2787,7 @@ bin/magento remote-storage:sync
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `saas:initialize:project`
@@ -2801,7 +2800,7 @@ bin/magento saas:initialize:project [-p|--projectName PROJECTNAME]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--projectName`, `-p`
 
@@ -2820,7 +2819,7 @@ bin/magento saas:list:projects [-p|--projectId [PROJECTID]] [-e|--environmentId 
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--projectId`, `-p`
 
@@ -2845,7 +2844,7 @@ SaaS サービスにフィードデータを再同期します。
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--feed`
 
@@ -2916,7 +2915,7 @@ bin/magento sampledata:deploy [--no-update]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--no-update`
 
@@ -2936,7 +2935,7 @@ composer.jsonからすべてのサンプルデータパッケージを削除す�
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--no-update`
 
@@ -2956,7 +2955,7 @@ bin/magento sampledata:reset
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `security:recaptcha:disable-for-user-forgot-password`
@@ -2969,7 +2968,7 @@ bin/magento security:recaptcha:disable-for-user-forgot-password
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `security:recaptcha:disable-for-user-login`
@@ -2982,7 +2981,7 @@ bin/magento security:recaptcha:disable-for-user-login
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `security:tfa:google:set-secret`
@@ -3010,7 +3009,7 @@ Google OTPの生成に使用するシークレットを設定します。
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `security:tfa:providers`
@@ -3023,7 +3022,7 @@ bin/magento security:tfa:providers
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `security:tfa:reset`
@@ -3051,7 +3050,7 @@ bin/magento security:tfa:reset <user> <provider>
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `server:run`
@@ -3064,7 +3063,7 @@ bin/magento server:run [-p|--port [PORT]] [-b|--background [BACKGROUND]] [-wn|--
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--port`, `-p`
 
@@ -3140,7 +3139,7 @@ ApplicationServerの状態モニターからの出力を集計します
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `setup:backup`
@@ -3153,7 +3152,7 @@ Magento アプリケーションのコードベース、メディア、データ
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--code`
 
@@ -3178,7 +3177,7 @@ Magento アプリケーションのコードベース、メディア、データ
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -3193,7 +3192,7 @@ bin/magento setup:config:set [--remote-storage-driver REMOTE-STORAGE-DRIVER] [--
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--remote-storage-driver`
 
@@ -4084,7 +4083,7 @@ Redis サーバーユーザー
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -4099,11 +4098,11 @@ DB内のデータのインストールとアップグレード
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -4133,7 +4132,7 @@ bin/magento setup:db-declaration:generate-patch [--revertable [REVERTABLE]] [--t
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--revertable`
 
@@ -4160,7 +4159,7 @@ bin/magento setup:db-declaration:generate-whitelist [--module-name [MODULE-NAME]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--module-name`
 
@@ -4180,7 +4179,7 @@ bin/magento setup:db-schema:add-slave [--host HOST] [--dbname DBNAME] [--usernam
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--host`
 
@@ -4231,7 +4230,7 @@ bin/magento setup:db-schema:add-slave [--host HOST] [--dbname DBNAME] [--usernam
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -4246,7 +4245,7 @@ bin/magento setup:db-schema:split-quote [--host HOST] [--dbname DBNAME] [--usern
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--host`
 
@@ -4288,7 +4287,7 @@ bin/magento setup:db-schema:split-quote [--host HOST] [--dbname DBNAME] [--usern
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -4303,7 +4302,7 @@ bin/magento setup:db-schema:split-sales [--host HOST] [--dbname DBNAME] [--usern
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--host`
 
@@ -4345,7 +4344,7 @@ Sales DB ユーザーパスワード
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -4360,7 +4359,7 @@ DB スキーマのインストールとアップグレード
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--convert-old-scripts`
 
@@ -4371,7 +4370,7 @@ DB スキーマのインストールとアップグレード
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -4386,11 +4385,11 @@ DB スキーマまたはデータをアップグレードする必要がある�
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -4405,7 +4404,7 @@ DI設定と、自動生成可能なすべての欠落クラスを生成します
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `setup:install`
@@ -4418,7 +4417,7 @@ Magento アプリケーションをインストールします
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--remote-storage-driver`
 
@@ -5529,7 +5528,7 @@ Magentoのインタラクティブなインストール
 
 #### `--safe-mode`
 
-Magentoを安全にインストールし、列の削除などの破壊的な操作にダンプを追加
+列の削除などの破壊的な操作にダンプが存在するMagentoの安全なインストール
 
 - 値を受け入れる
 
@@ -5541,14 +5540,14 @@ Magentoを安全にインストールし、列の削除などの破壊的な操�
 
 #### `--dry-run`
 
-Magento インストールはドライランモードで実行されます
+Magentoのインストールはドライランモードで実行されます
 
 - 既定：`false`
 - 値を受け入れる
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -5571,7 +5570,7 @@ bin/magento setup:performance:generate-fixtures [-s|--skip-reindex] [--] <profil
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--skip-reindex`, `-s`
 
@@ -5587,11 +5586,11 @@ bin/magento setup:performance:generate-fixtures [-s|--skip-reindex] [--] <profil
 bin/magento setup:rollback [-c|--code-file CODE-FILE] [-m|--media-file MEDIA-FILE] [-d|--db-file DB-FILE] [--magento-init-params MAGENTO-INIT-PARAMS]
 ```
 
-Magento アプリケーションのコードベース、メディア、データベースをロールバックします
+Magento アプリケーションのコードベース、メディア、データベースをロールバック
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--code-file`, `-c`
 
@@ -5613,7 +5612,7 @@ var/backups内のdb バックアップファイルのベースネーム
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -5637,7 +5636,7 @@ bin/magento setup:static-content:deploy [-f|--force] [-s|--strategy [STRATEGY]] 
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--force`, `-f`
 
@@ -5810,7 +5809,7 @@ bin/magento setup:store-config:set [--base-url BASE-URL] [--language LANGUAGE] [
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--base-url`
 
@@ -5868,7 +5867,7 @@ Magento管理者URLとフォームで「セキュリティキー」機能を使�
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -5883,11 +5882,11 @@ Magento アプリケーションをアンインストールします
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -5898,11 +5897,11 @@ Magento アプリケーションをアンインストールします
 bin/magento setup:upgrade [--keep-generated] [--convert-old-scripts [CONVERT-OLD-SCRIPTS]] [--safe-mode [SAFE-MODE]] [--data-restore [DATA-RESTORE]] [--dry-run [DRY-RUN]] [--magento-init-params MAGENTO-INIT-PARAMS]
 ```
 
-Magento アプリケーション、DB データ、スキーマをアップグレードします
+Magento アプリケーション、DB データ、スキーマをアップグレード
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--keep-generated`
 
@@ -5920,7 +5919,7 @@ Magento アプリケーション、DB データ、スキーマをアップグレ
 
 #### `--safe-mode`
 
-Magentoを安全にインストールし、列の削除などの破壊的な操作にダンプを追加
+列の削除などの破壊的な操作にダンプが存在するMagentoの安全なインストール
 
 - 値を受け入れる
 
@@ -5932,14 +5931,14 @@ Magentoを安全にインストールし、列の削除などの破壊的な操�
 
 #### `--dry-run`
 
-Magento インストールはドライランモードで実行されます
+Magentoのインストールはドライランモードで実行されます
 
 - 既定：`false`
 - 値を受け入れる
 
 #### `--magento-init-params`
 
-任意のコマンドに追加して、Magentoの初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
+任意のコマンドに追加して、Magento初期化パラメーターをカスタマイズします。例：`MAGE_MODE=developer&MAGE_DIRS[base][path]=/var/www/example.com&MAGE_DIRS[cache][path]=/var/tmp/cache`
 
 - 値が必要です
 
@@ -5954,7 +5953,7 @@ bin/magento store:list
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `store:website:list`
@@ -5967,7 +5966,7 @@ Web サイトのリストを表示します
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `support:backup:code`
@@ -5980,7 +5979,7 @@ bin/magento support:backup:code [--name [NAME]] [-o|--output [OUTPUT]] [-l|--log
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--name`
 
@@ -6012,7 +6011,7 @@ DB バックアップの作成
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--name`
 
@@ -6051,7 +6050,7 @@ bin/magento support:utility:check [--hide-paths]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--hide-paths`
 
@@ -6071,7 +6070,7 @@ bin/magento support:utility:paths [-f|--force]
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--force`, `-f`
 
@@ -6093,7 +6092,7 @@ bin/magento theme:uninstall [--backup-code] [-c|--clear-static-content] [--] <th
 
 #### `theme`
 
-テーマのパス。 テーマパスは、エリア/ベンダー/名前のフルパスとして指定する必要があります。 例えば、フロントエンド/Magento/blankなどです
+テーマのパス。 テーマパスは、エリア/ベンダー/名前のフルパスとして指定する必要があります。 frontend/Magento/blankのように指定します
 
 - 既定：`[]`
 - 必須
@@ -6102,7 +6101,7 @@ bin/magento theme:uninstall [--backup-code] [-c|--clear-static-content] [--] <th
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--backup-code`
 
@@ -6129,7 +6128,7 @@ Varnish VCLを生成し、コマンドラインにエコーします
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--access-list`
 
@@ -6204,7 +6203,7 @@ JSON形式のWebhook ペイロード
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `webhooks:generate:module`
@@ -6217,7 +6216,7 @@ Webhook登録に基づくプラグインの生成
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `webhooks:info`
@@ -6245,7 +6244,7 @@ Webhook タイプ （前、後）
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 #### `--depth`
 
@@ -6265,7 +6264,7 @@ bin/magento webhooks:list
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
 
 
 ## `webhooks:list:all`
@@ -6286,4 +6285,4 @@ bin/magento webhooks:list:all <module_name>
 
 ### オプション
 
-グローバルオプションについては、[&#x200B; グローバルオプション &#x200B;](#global-options)を参照してください。
+グローバルオプションについては、[ グローバルオプション ](#global-options)を参照してください。
