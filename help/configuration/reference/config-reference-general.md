@@ -282,7 +282,7 @@ ht-degree: 0%
 | 設定の書き出し | `system/full_page_cache/varnish/export_button_version4` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | ログに保存された日数 | `system/bulk/lifetime` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | メディアストレージ | `system/media_storage_configuration/media_storage` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
-| メディア データベースを選択 | `system/media_storage_configuration/media_database` （Commerce 2.4.3では非推奨） | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
+| Select Media Database | `system/media_storage_configuration/media_database` （Commerce 2.4.3では非推奨） | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | 環境の更新時間 | `system/media_storage_configuration/configuration_update_time` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | ファイル、日数を保存 | `system/magento_scheduled_import_export_log/save_days` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | スケジュールされたファイル履歴のクリーニングを有効にする | `system/magento_scheduled_import_export_log/enabled` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
