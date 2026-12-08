@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 26d4813c28a6b13b1e12d038748c9d22b728bb30
 workflow-type: tm+mt
-source-wordcount: '1223'
+source-wordcount: '1431'
 ht-degree: 0%
 ---
 # [!DNL Commerce Version Tool]のトラブルシューティング
@@ -216,6 +216,24 @@ Failed to forward-apply prerequisite 247p9-2026-04-001-EE when preparing dry-run
 - その結果と、関連するセキュリティ パッチのリリースノートを比較します。
 - 検査したコードベースが、レポート対象のデプロイ済み環境と一致することを確認します。
 - 不明なステータスが是正計画をブロックする場合は、Adobe Commerce サポートにお問い合わせください。
+
+### 不明なCVE ステータス {#unknown-cve-status}
+
+`vulnerability_status`のCommon Vulnerabilities and Exposures （CVE） エントリのステータスが`UNKNOWN`の場合、[!DNL CVT]はそのCVEに対するインストールが保護されているかどうかを判断できません。 このステータスは、パッチが見つからないか、インストールが保護されていることを確認しません。
+
+`UNKNOWN` CVE ステータスは、ツールが分類できない関連パッチ（`unknown_patches`にリスト）の結果として発生する可能性があります。 カスタマイズされたコードを使用すると、パッチ検出チェックが想定されるコードと一致しないようにできます。
+
+調査するには：
+
+1. `unknown_patches`を確認し、パッチレジストリを使用してCVEに関連付けられているパッチを特定します。
+1. コードの違いを調査する前に、`warnings`でレジストリまたはpatch-diff アクセスの問題を確認してください。
+1. 不明なパッチについて、`var/log/patch_status.log`の順方向および逆方向ドライランの結果を確認します。
+1. 検査したコードベースのカスタマイズと一致しなかったファイルとコードセクションを比較します。
+1. 検出の問題を解決した後、レポートを再度実行し、CVE ステータスを確認します。
+
+パッチ検出に関する警告と修正については、前の節の「パッチの欠落または不明」および「パッチの差分」アクセスを参照してください。 ステータスが`UNKNOWN`のままの場合は、[&#x200B; ヘルプの取得](#getting-help)に記載されている詳細をAdobe Commerce サポートにお問い合わせください。
+
+不明なCVE ステータスがレポート内のすべてのパッチに関連していると仮定しないでください。 CVEがマッピングされていないパッチは、`missing_patches`の下に表示される場合でも、`UNKNOWN` CVE ステータスを生成できません。
 
 ### 出力が生成されない
 
