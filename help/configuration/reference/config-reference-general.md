@@ -30,7 +30,7 @@ ht-degree: 0%
 ---
 # 一般および詳細設定パスのリファレンス
 
-このトピックでは、一般的な設定パスと高度な設定パスおよび&#x200B;_not_ [機密値とシステム固有の値](config-reference-sens.md)をリストします。 [`magento app:config:dump` コマンド &#x200B;](../cli/export-configuration.md)は、これらの値をソース コントロールにある共有設定ファイル `app/etc/config.php`に書き込みます。
+このトピックでは、一般的な設定パスと高度な設定パスおよび&#x200B;_not_ [機密値とシステム固有の値](config-reference-sens.md)をリストします。 [`magento app:config:dump` コマンド ](../cli/export-configuration.md)は、これらの値をソース コントロールにある共有設定ファイル `app/etc/config.php`に書き込みます。
 
 任意の構成設定を上書きする方法や、機密設定を設定する方法については、[環境変数を使用して構成設定を上書きする](override-config-settings.md#environment-variables)を参照してください。
 
@@ -282,7 +282,7 @@ ht-degree: 0%
 | 設定の書き出し | `system/full_page_cache/varnish/export_button_version4` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | ログに保存された日数 | `system/bulk/lifetime` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | メディアストレージ | `system/media_storage_configuration/media_storage` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
-| メディア データベースを選択 | `system/media_storage_configuration/media_database` （Commerce 2.4.3では非推奨） | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
+| Select Media Database | `system/media_storage_configuration/media_database` （Commerce 2.4.3では非推奨） | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | 環境の更新時間 | `system/media_storage_configuration/configuration_update_time` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | ファイル、日数を保存 | `system/magento_scheduled_import_export_log/save_days` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | スケジュールされたファイル履歴のクリーニングを有効にする | `system/magento_scheduled_import_export_log/enabled` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
