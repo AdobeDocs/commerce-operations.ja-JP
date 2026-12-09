@@ -31,7 +31,7 @@ Adobeでは、Adobe Commerceのサポート期間が3年間または延長され
 
 一般提供（GA）日からの標準の3年間のサポート期間。 標準サポートには、品質修正、セキュリティパッチ、Adobe Commerceのオンコールサポートが含まれています。
 
-- **品質修正** – お客様は、[Adobe Commerce サポート &#x200B;](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)またはセルフサービス [[!DNL Quality Patches Tool]](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)を通じて、品質修正にアクセスできます。
+- **品質修正** – お客様は、[Adobe Commerce サポート &#x200B;](https://experienceleague.adobe.com/ja/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)またはセルフサービス [[!DNL Quality Patches Tool]](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ja)を通じて、品質修正にアクセスできます。
 
 - **セキュリティ修正** - Adobeは、3年間のサポート期間に対して、累積[&#x200B; セキュリティパッチ &#x200B;](versioning-policy.md#security-patch-release)によるセキュリティ修正を提供します。 Common Vulnerability Scoring System （CVSS）スコアが9.0以上の脆弱性に対しては、Adobeはオプションの[個別の重大なセキュリティ修正](versioning-policy.md#isolated-critical-security-fix)もリリースします。
 
@@ -221,7 +221,7 @@ Adobe Commerce 2.4.6の場合、2027年第3四半期には、8月31日までの�
 - Adobeの最新機能である、AIを活用したマーチャンダイジング、コンポーザブルストアフロントアーキテクチャ、Adobe Experience Cloudとのネイティブ統合にアクセスできます。
 - 定期的なアップグレードサイクルを排除できます。
 
-移行の評価を開始するには、Adobe アカウントチームにお問い合わせください。 詳しくは、[Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/overview)を参照してください。
+移行の評価を開始するには、Adobe アカウントチームにお問い合わせください。 詳しくは、[Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/ja/docs/commerce/cloud-service/overview)を参照してください。
 
 ### 代替パス：サポート対象のAdobe Commerce オンクラウド版またはオンプレミス リリースへのアップグレード
 
