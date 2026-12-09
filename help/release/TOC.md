@@ -4,10 +4,10 @@ user-guide-description: Adobe Commerceのパッチとサービスに関するす
 feature: Release Notes
 recommendations: noDisplay, noCatalog
 nudge: true
-source-git-commit: ffc6ecc659b60ec50957942a2102f4b804a8b424
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '114'
-ht-degree: 30%
+source-wordcount: '112'
+ht-degree: 31%
 ---
 
 # リリース情報 {#release}
@@ -55,7 +55,7 @@ ht-degree: 30%
 - 計画とポリシー {#planning}
   - [ライフサイクルポリシー](lifecycle-policy.md)
   - [Commerce環境を保護するために必要なアクションと期限](security-enforcement-policy.md)
-  - [月間セキュリティ分離パッチポリシー](monthly-isolated-security-patches.md)
+  - [セキュリティパッチポリシー](security-patching-policy.md)
   - [バージョン管理ポリシー](versioning-policy.md)
   - [リリーススケジュール](schedule.md)
 - [バージョン別の機能](features.md)
@@ -64,4 +64,4 @@ ht-degree: 30%
   - [Adobe Commerce](packages/adobe-commerce.md)
   - [Magento Open Source](packages/magento-open-source.md)
 - [ドキュメントの更新](documentation-updates.md)
-- [業務ガイドに戻る](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html?lang=ja)
+- [業務ガイドに戻る](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html)

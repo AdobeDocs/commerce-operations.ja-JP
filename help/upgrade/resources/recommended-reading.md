@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '441'
+source-wordcount: '443'
 ht-degree: 2%
 ---
 # アップグレード計画に関する推奨事項
@@ -30,17 +30,17 @@ ht-degree: 2%
           <ul>
             <li><a href="https://blog.adobe.com/">Adobeブログ</a></li>
             <li><a href="https://blog.adobe.com/">Adobe Developers ブログ</a></li>
-            <li><a href="https://experienceleague.adobe.com/ja/docs/commerce-knowledge-base/kb/overview">アドビ ヘルプセンター</a></li>
-            <li><a href="https://helpx.adobe.com/jp/security/security-bulletin.html">Adobe セキュリティ情報</a></li>
+            <li><a href="https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/overview">アドビ ヘルプセンター</a></li>
+            <li><a href="https://www.adobe.com/trust/security/bulletins-and-advisories.html">Adobe セキュリティ情報</a></li>
             <li><a href="https://developer.adobe.com/commerce/">Adobe Developer サイト上のAdobe Commerce</a></li>
-            <li><a href="https://experienceleague.adobe.com/docs/commerce-operations/release/notes/overview.html?lang=ja">Adobe Commerce オンクラウドまたはオンプレミスのリリースノート</a></li>
+            <li><a href="https://experienceleague.adobe.com/docs/commerce-operations/release/notes/overview.html">Adobe Commerce オンクラウドまたはオンプレミスのリリースノート</a></li>
             <li><a href="https://solutionpartners.adobe.com/solution-partners.html">ソリューションパートナーポータル</a></li>
           </ul>
         </td>
       <td><strong> ツール </strong>
         <p>Adobe Commerceの検索や使用が容易になるように設計されたツールを参照します。</p>
           <ul>
-            <li><a href="https://experienceleague.adobe.com/ja/docs/commerce-learn/tutorials/extensibility/backend-development/upgrade/uct-phpstorm">互換性ツール PhpStorm プラグインのアップグレード </a> （ビデオ）</li>
+            <li><a href="https://experienceleague.adobe.com/en/docs/commerce-learn/tutorials/extensibility/backend-development/upgrade/uct-phpstorm">互換性ツール PhpStorm プラグインのアップグレード </a> （ビデオ）</li>
             <li><a href="../upgrade-compatibility-tool/overview.md">互換性のアップグレード ツール</a></li>
             <li><a href="https://magentocommeng.slack.com/archives/C019Y143U9F">#UpgradeCompatibilityTool Slack channel</a></li>
             <li><a href="../../tools/quality-patches-tool/usage.md">品質パッチツール</a></li>
@@ -51,9 +51,9 @@ ht-degree: 2%
       <td><strong> カレンダーとポリシー</strong>
         <p>Adobe Commerceのリリースとポリシーに関する詳細を確認します。</p>
           <ul>
-            <li><a href="https://experienceleague.adobe.com/ja/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-eos-policy-faq">Adobe Commerce ソフトウェアのサポート終了に関するFAQ</a></li>
+            <li><a href="https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-eos-policy-faq">Adobe Commerce ソフトウェアのサポート終了に関するFAQ</a></li>
             <li><a href="https://developer.adobe.com/commerce/marketplace/guides/sellers/compatibility/requirements">Commerce Marketplace ポリシー</a></li>
-            <li><a href="https://experienceleague.adobe.com/ja/docs/commerce-knowledge-base/kb/faq/adobe-commerce-release-strategy-lifecycle-policy">新しいAdobe Commerce リリース戦略、更新されたライフサイクルポリシー、および拡張サポートに関するFAQ</a></li>
+            <li><a href="https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/faq/adobe-commerce-release-strategy-lifecycle-policy">新しいAdobe Commerce リリース戦略、更新されたライフサイクルポリシー、および拡張サポートに関するFAQ</a></li>
             <li><a href="https://www.adobe.com/content/dam/cc/en/legal/terms/enterprise/pdfs/Adobe-Commerce-Software-Lifecycle-Policy.pdf">ライフサイクルポリシー</a></li>
             <li><a href="../../release/schedule.md">リリーススケジュール</a></li>
             <li><a href="../../release/versioning-policy.md">リリースタイプ</a></li>
@@ -74,8 +74,8 @@ ht-degree: 2%
         <p>ストアフロントを安全に保ち、効率的に運営する。 Adobeの豊富なテクニカルドキュメントを確認して、Adobe Commerceのアップグレードに備えましょう。</p>
           <ul>
             <li><a href="recommended-upgrade-paths.md">推奨されるアップグレードパス</a></li>
-            <li><a href="https://experienceleague.adobe.com/ja/docs/commerce-learn/tutorials/extensibility/backend-development/upgrade/2-4-upgrade-workshop">2.4 テクニカルアップグレードワークショップの録画</a></li>
-            <li><a href="https://experienceleague.adobe.com/ja/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/cannot-access-the-latest-magento-commerce-pre-release">プリリリースへのアクセス</a></li>
+            <li><a href="https://experienceleague.adobe.com/en/docs/commerce-learn/tutorials/extensibility/backend-development/upgrade/2-4-upgrade-workshop">2.4 テクニカルアップグレードワークショップの録画</a></li>
+            <li><a href="https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/cannot-access-the-latest-magento-commerce-pre-release">プリリリースへのアクセス</a></li>
             <li><a href="../../release/beta.md">Beta リリースの概要</a></li>
             <li><a href="https://developer.adobe.com/commerce/contributor/guides/code-contributions/backward-compatibility-policy">後方互換性のない開発</a></li>
             <li><a href="https://developer.adobe.com/commerce/php/development/backward-incompatible-changes/">後方互換性のない変更</a></li>
