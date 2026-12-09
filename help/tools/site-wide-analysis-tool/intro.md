@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '649'
+source-wordcount: '653'
 ht-degree: 2%
 ---
 # [!DNL Site-Wide Analysis Tool]
@@ -47,7 +47,7 @@ ht-degree: 2%
     また、web サイトの健全性が時間とともにどのように変化するかを追跡するための過去のチャートも含まれます。
   - 次のリソースへのリンクを提供する&#x200B;**[!UICONTROL Security Center Widget]**&#x200B;を表示します。
     - [技術 [!DNL Stack]  バージョンの [!DNL end of life (EOL)]への準拠](/help/installation/system-requirements.md)
-    - [Adobe セキュリティ情報](https://helpx.adobe.com/jp/security/security-bulletin.html)
+    - [Adobe セキュリティ情報](https://www.adobe.com/trust/security/bulletins-and-advisories.html)
     - [&#x200B; [!DNL Security Scan Tool]からのおすすめ](https://experienceleague.adobe.com/ja/docs/commerce-admin/systems/security/security-scan)
     - [[!DNL Site-Wide Analysis Tool]のベストプラクティス セキュリティの推奨事項](/help/tools/site-wide-analysis-tool/recommendations.md)
 
@@ -69,7 +69,7 @@ ht-degree: 2%
 web サイトに関する重要なインサイトを一元的に確認。 [!DNL Site-Wide Analysis Tool]を使用すると、[!UICONTROL Security Center Widget]、[!DNL Upgrade Compatibility Tool]、[!DNL Managed Alerts]から直接アクセスおよび情報を取得できます。
 
 - **[!UICONTROL Security Center Widget]** - サイトのセキュリティ インサイトを表示します。<br>
-セキュリティ情報には、[技術 [!DNL Stack]  バージョンのコンプライアンスに関する [!DNL end of life (EOL)]](/help/installation/system-requirements.md), [Adobe Security Bulletin](https://helpx.adobe.com/jp/security/security-bulletin.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/ja/docs/commerce-admin/systems/security/security-scan), and [[!DNL Site-Wide Analysis Tool]  ベストプラクティス セキュリティの推奨事項](/help/tools/site-wide-analysis-tool/recommendations.md)が含まれています。
+セキュリティ情報には、[技術 [!DNL Stack]  バージョンのコンプライアンスに関する [!DNL end of life (EOL)]](/help/installation/system-requirements.md), [Adobe Security Bulletin](https://www.adobe.com/trust/security/bulletins-and-advisories.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/ja/docs/commerce-admin/systems/security/security-scan), and [[!DNL Site-Wide Analysis Tool]  ベストプラクティス セキュリティの推奨事項](/help/tools/site-wide-analysis-tool/recommendations.md)が含まれています。
 
   [[!DNL Security Scan Tool]](https://experienceleague.adobe.com/ja/docs/commerce-admin/systems/security/security-scan)は、Adobe CommerceおよびMagento Open-Sourceのお客様に、マルウェアを積極的に検出し、ストアが侵害された場合に警告することにより、ストアのセキュリティ対策に関するリアルタイムのインサイトを提供します。
 

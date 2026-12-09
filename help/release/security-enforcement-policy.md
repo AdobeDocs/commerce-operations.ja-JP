@@ -35,9 +35,9 @@ level_v2:
     internal-label: Experienced
 badgePaas: label="Cloud 2.4.4上のAdobe Commerce - 2.4.9のみ" type="Informative" url="https://experienceleague.adobe.com/ja/docs/commerce/user-guides/product-solutions" tooltip="Cloud バージョン 2.4.4 ～ 2.4.9のAdobe Commerceにのみ適用されます"
 nudge: true
-source-git-commit: 5cfbac0f93bc8f82c1af04057c0d9ac3b1f3abb4
+source-git-commit: 4ccfba681106c8eae3da2589dd68335293c0771f
 workflow-type: tm+mt
-source-wordcount: '2181'
+source-wordcount: '2185'
 ht-degree: 0%
 ---
 
@@ -51,7 +51,7 @@ ht-degree: 0%
 
 Adobeでは、進化するリスクに対処し、Adobe Commerce on Cloudのお客様を最高のセキュリティ基準に設定することを保証することに引き続き取り組んでいます。 次の項目を含みます。
 
-1. 重大な脆弱性に対する迅速かつ予測可能な保護のための毎月分離されるセキュリティ修正
+1. 毎月のセキュリティパッチリリースと分離された重大なセキュリティ修正により、重大な脆弱性に対する迅速かつ予測可能な保護を実現します
 
 2. Commerce向けクラウドパッチ パッケージを使用すると、Adobeのパッチとホットフィックスを確実に提供し、クラウド環境との統合を向上させ、重要な問題を迅速に解決できます
 
@@ -156,8 +156,8 @@ Adobeを使用すると、これらのソフトウェアの依存関係を直接
 
 | Adobe Commerce on Cloudの現在のバージョン | 必要なアクション | 期限 |
 | --- |--- |--- |
-| バージョン 2.4.4または2.4.5 | Cloud バージョン 2.4.9 （または最新バージョン）でAdobe Commerceにアップグレードするか、[!DNL Adobe Commerce as a Cloud Service]に移行します。理由：バージョン 2.4.4および2.4.5では、2027年5月31日まで、コアアプリケーションに対する限定的な個別のセキュリティ修正のみが提供されます。 <br>これには、品質の修正、アプリケーション依存関係（PHPなど）の互換性サポート、プラットフォーム依存関係の更新は含まれません。 Adobeの[&#x200B; ライフサイクルポリシー](/help/release/lifecycle-policy.md)を参照してください。 | 2027年6月1日（PT） |
-| バージョン 2.4.6または2.4.7 | Cloud バージョン 2.4.9 （または最新バージョン）でAdobe Commerceにアップグレードするか、[!DNL Adobe Commerce as a Cloud Service]に移行します。理由：バージョン 2.4.6は、2027年8月30日（PT）まで延長サポートを受け、2028年5月31日（PT）までコアアプリケーションに対する限定的な個別のセキュリティ修正のみを受け取ります。 <br>バージョン 2.4.7は、2027年5月31日（PT）まで標準サポートを受け、2028年5月31日（PT）まで拡張サポートを受けます。 Adobeの[&#x200B; ライフサイクルポリシー](/help/release/lifecycle-policy.md)を参照してください。 | 2028年6月1日（PT） |
+| バージョン 2.4.4または2.4.5 | Cloud バージョン 2.4.9 （または最新バージョン）でAdobe Commerceにアップグレードするか、[!DNL Adobe Commerce as a Cloud Service]に移行します。理由：バージョン 2.4.4および2.4.5では、2027年5月31日まで、コアアプリケーションに対する限定的な個別セキュリティパッチのみが提供されます。 <br>これには、品質の修正、アプリケーション依存関係（PHPなど）の互換性サポート、プラットフォーム依存関係の更新は含まれません。 Adobeの[&#x200B; ライフサイクルポリシー](/help/release/lifecycle-policy.md)を参照してください。 | 2027年6月1日（PT） |
+| バージョン 2.4.6または2.4.7 | Cloud バージョン 2.4.9 （または最新バージョン）でAdobe Commerceにアップグレードするか、[!DNL Adobe Commerce as a Cloud Service]に移行します。理由：バージョン 2.4.6は、2027年8月31日（PT）まで延長サポートを受け、2028年5月31日（PT）までコアアプリケーションのセキュリティのみの – p パッチを受け取ります。 <br>バージョン 2.4.7は、2027年5月31日（PT）まで標準サポートを受け、2028年5月31日（PT）まで拡張サポートを受けます。 Adobeの[&#x200B; ライフサイクルポリシー](/help/release/lifecycle-policy.md)を参照してください。 | 2028年6月1日（PT） |
 | バージョン 2.4.8または2.4.9 | Adobe Commerce Cloud版のアップグレードアクションは必要ありません。 アクション 1のサードパーティ製ソフトウェアの依存関係の期限は引き続き適用されます。<br>理由：期限が設定されていません。 | 影響しない |
 
 #### 手順2：アップグレードまたは移行パスの決定

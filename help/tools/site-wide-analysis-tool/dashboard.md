@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '867'
+source-wordcount: '869'
 ht-degree: 0%
 ---
 # [!UICONTROL Dashboard]
@@ -32,7 +32,7 @@ Adobe Commerceの[!UICONTROL External Resources]のリンクのリストもあ�
 [!UICONTROL Upgrade Compatibility Tool]を使用すると、カスタマイズされた機能にコアコードが変更されたタイミングを特定できます。
 
 * **[!UICONTROL Security Center Widget]**: サイトのセキュリティインサイトを表示します。
-表示されるセキュリティ情報には、[技術 [!DNL Stack]  バージョンのコンプライアンスに関する [!DNL end of life (EOL)]](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/system-requirements.html?lang=ja), [Adobe Security Bulletin](https://helpx.adobe.com/jp/security/security-bulletin.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/docs/commerce-admin/systems/security/security-scan.html?lang=ja), and [[!DNL Site-Wide Analysis Tool]  ベストプラクティス セキュリティの推奨事項](https://experienceleague.adobe.com/docs/commerce-operations/tools/site-wide-analysis-tool/recommendations.html?lang=ja)が含まれています。<br>
+表示されるセキュリティ情報には、[技術 [!DNL Stack]  バージョンのコンプライアンスに関する [!DNL end of life (EOL)]](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/system-requirements.html?lang=ja), [Adobe Security Bulletin](https://www.adobe.com/trust/security/bulletins-and-advisories.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/docs/commerce-admin/systems/security/security-scan.html?lang=ja), and [[!DNL Site-Wide Analysis Tool]  ベストプラクティス セキュリティの推奨事項](https://experienceleague.adobe.com/docs/commerce-operations/tools/site-wide-analysis-tool/recommendations.html?lang=ja)が含まれています。<br>
 [[!UICONTROL Security Scan Tool]](https://experienceleague.adobe.com/docs/commerce-admin/systems/security/security-scan.html?lang=ja)は、セキュリティ リスクについてAdobe Commerce サイトを監視します。 また、セキュリティリスク、マルウェア、脅威が発生した場合には、加盟店ストア上のマルウェアを先見的かつ効率的に検出して、加盟店に通知したり、Adobe Commerceのパッチやアップデートが欠けていることを特定したりできます。
 
 * **[!UICONTROL Extensions]**：現在Adobe Commerce インスタンスにインストールされている拡張機能を表示します。 [Adobe Commerce Marketplace](https://commercemarketplace.adobe.com//extensions.html)の情報は、利用可能な場合、そこに記載されている拡張機能について提供されます。
