@@ -1,21 +1,9 @@
 ---
-product_v2:
-  - id: eadea719-cf89-469b-a6fd-a236a7138047
-    internal-label: Commerce
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-    internal-label: Admin
-  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
-    internal-label: Developer
-level_v2:
-  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
-    internal-label: Experienced
-source-git-commit: 63e52c8451f368e2d2a36096fc11c7ead62ee94e
+source-git-commit: d02d269fd7ceb987c8f1fe5c0d809778b105e0c6
 workflow-type: tm+mt
-source-wordcount: '704'
+source-wordcount: '1014'
 ht-degree: 0%
 ---
-
 # 概要
 
 このプロジェクトでは、Rake タスクを使用して、ドキュメントワークフローの一部を自動化します。 ほとんどのタスクはExL Commerce ドキュメントリポジトリ間で共有され、[`adobe-comdox-exl-rake-tasks`](https://github.com/commerce-docs/adobe-comdox-exl-rake-tasks) gemから取得されます。 以下のいくつかのタスクは、このリポジトリに固有のものです。
@@ -101,6 +89,34 @@ bundle exec rake whatsnew_feedback
 入力は既に存在している必要があります。 更新する場合は、`bundle exec rake whatsnew_consolidated`を個別に実行します。 フィードバックタスクは、リモートコンテンツの取得、プロジェクト設定の読み取り、入力の再生成を行いません。
 
 入力が見つからないか、形式が正しくない場合は、既存のフィルターされたインクルードを置き換えずにタスクに失敗します。 入力ファイルは変更されず、フィルタリングされた出力はアトミックにパブリッシュされます。
+
+### `check_product_availability_versions`
+
+[`_data/product-availability.yml`](_data/product-availability.yml)の拡張機能とサービスのバージョンを、リンクされたリリースノートと照合します。 このタスクを使用して、製品可用性データを更新し、手作業によるレビューが必要なエントリを特定します。
+
+`(latest)`とマークされた各製品のサポート行のバージョンのみが更新されます。 その他のすべてのサポート行のバージョンは変更されません。
+
+**使用状況：**
+
+```sh
+bundle exec rake check_product_availability_versions
+```
+
+このタスクには引数が必要なく、リンクされたリリースノートへのネットワークアクセスが必要です。 `extensions`と`services`の下の各エントリを、その`docs.Release Notes` URLと`core`値が`latest`を含むサポート行を使用して確認します。
+
+現在のバージョンには、バージョン番号（`1.2`や`1.2.3`など）が2つまたは3つだけ含まれている必要があります。 タスクは、リリースノート URLに`.md`のサフィックスを付けて、フラグメントなしでリクエストします。 最初の見出しをスキップすると、アルファマーカーまたはベータマーカーを含まない見出しに最初のバージョン番号が使用されます。
+
+> **注意：**&#x200B;新しい拡張機能またはサービスを追加する場合は、ページタイトルの後の見出しに最新のバージョン番号を含むページに`docs.Release Notes`を設定します。 サポートされている見出しの例には、`## Version 1.2.3`、`## Live Search 4.7.2`および`### 2.15.0`があります。 タスクでは、バージョンの見出しが最も新しい順に表示されます。 本文またはテーブル内のバージョン番号は検出できません。 例えば、[`_data/product-availability.yml`](_data/product-availability.yml)の既存の拡張機能とサービスのエントリと、リンクされたリリースノートを確認します。
+
+**出力：**
+
+- 検出されたバージョンが異なる場合、各製品の`(latest)` サポート行の直後に`version`を更新します。 これは差分チェックであり、新しいバージョンの比較ではありません。
+- その他のサポート行、コメント、および書式をデータファイルに保持します。
+- `tmp/product-availability-report.md`を書き込み、バージョンの変更や手作業によるレビューが必要なエントリを含め、レポートをコンソールに印刷します。
+
+リリースノート URLが見つからない、現在のバージョンを使用できない、フェッチ失敗、検出可能なバージョンのないリリースノートでは、影響を受けるエントリは変更されず、レポートに表示されます。 これらのエントリはタスクに失敗しないので、コマンドが成功した場合でもレポートを確認します。
+
+タスクはYAML データとレポートのみを更新します。 製品の可用性が再生成されることはありません。
 
 ### `get_released_versions`
 
