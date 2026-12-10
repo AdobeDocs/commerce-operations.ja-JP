@@ -3,7 +3,7 @@ title: ソフトウェアライフサイクルポリシー
 description: 各リリースラインのサポート終了日を含む、Adobe Commerceの標準サポート、拡張サポート、セキュリティのみの移行期間について説明します。
 exl-id: 9ee4ecc8-d893-412a-a605-5a8606a1b9a9
 nudge: true
-last-update: 2026-09-18
+last-update: 2026-12-09
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -15,7 +15,7 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4ccfba681106c8eae3da2589dd68335293c0771f
+source-git-commit: 5c11323fedae3b7343996f93cd250398476c16a3
 workflow-type: tm+mt
 source-wordcount: '1557'
 ht-degree: 0%
@@ -23,7 +23,7 @@ ht-degree: 0%
 
 # Adobe Commerce ライフサイクルポリシー
 
-Adobe Commerce ライフサイクルポリシーを合理化し、お客様のミッションクリティカルなニーズをサポートするために、Adobeでは、各バージョンの一般提供（GA）日から3年間の標準サポートウィンドウを提供し、この期間に品質修正をリリースします。 各リリースのソフトウェアサポート終了の日付と詳細については、[&#x200B; サポート終了日](#end-of-support-dates)の表を参照してください。
+Adobe Commerce ライフサイクルポリシーを合理化し、お客様のミッションクリティカルなニーズをサポートするために、Adobeでは、各バージョンの一般提供（GA）日から3年間の標準サポートウィンドウを提供し、この期間に品質修正をリリースします。 各リリースのソフトウェアサポート終了の日付と詳細については、[ サポート終了日](#end-of-support-dates)の表を参照してください。
 
 Adobeでは、Adobe Commerceのサポート期間が3年間または延長されている間にサポート終了に達する可能性があるサードパーティサービスおよびソフトウェアの依存関係（PHPやMySQLなど）に対するセキュリティおよび品質修正は提供されません。 テストおよびサポートされているサードパーティ製テクノロジーの完全な一覧については、[必要システム構成](../installation/system-requirements.md)を参照してください。
 
@@ -31,11 +31,11 @@ Adobeでは、Adobe Commerceのサポート期間が3年間または延長され
 
 一般提供（GA）日からの標準の3年間のサポート期間。 標準サポートには、品質修正、セキュリティパッチ、Adobe Commerceのオンコールサポートが含まれています。
 
-- **品質修正** – お客様は、[Adobe Commerce サポート &#x200B;](https://experienceleague.adobe.com/ja/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)またはセルフサービス [[!DNL Quality Patches Tool]](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ja)を通じて、品質修正にアクセスできます。
+- **品質修正** – お客様は、[Adobe Commerce サポート ](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)またはセルフサービス [[!DNL Quality Patches Tool]](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)を通じて、品質修正にアクセスできます。
 
-- **セキュリティ修正** - Adobeは、3年間のサポート期間に対して、累積[&#x200B; セキュリティパッチ &#x200B;](versioning-policy.md#security-patch-release)によるセキュリティ修正を提供します。 Common Vulnerability Scoring System （CVSS）スコアが9.0以上の脆弱性に対しては、Adobeはオプションの[個別の重大なセキュリティ修正](versioning-policy.md#isolated-critical-security-fix)もリリースします。
+- **セキュリティ修正** - Adobeは、3年間のサポート期間に対して、累積[ セキュリティパッチ ](versioning-policy.md#security-patch-release)によるセキュリティ修正を提供します。 Common Vulnerability Scoring System （CVSS）スコアが9.0以上の脆弱性に対しては、Adobeはオプションの[個別の重大なセキュリティ修正](versioning-policy.md#isolated-critical-security-fix)もリリースします。
 
-- **ホットフィックス** - ゼロデイ脆弱性などの重大なセキュリティ問題については、最新のパッチまたはセキュリティパッチリリースを使用していない場合でも、Adobeは、サポートされているバージョンのすべてのユーザーに[&#x200B; ホットフィックス &#x200B;](https://support.magento.com/hc/en-us/sections/360003869892-Known-issues-patches-attached-)を提供します。 ホットフィックスは包括的なものではなく、最新のリリースにアップグレードして解決されるすべてのセキュリティ問題を解決するものではありません。
+- **ホットフィックス** - ゼロデイ脆弱性などの重大なセキュリティ問題については、最新のパッチまたはセキュリティパッチリリースを使用していない場合でも、Adobeは、サポートされているバージョンのすべてのユーザーに[ ホットフィックス ](https://support.magento.com/hc/en-us/sections/360003869892-Known-issues-patches-attached-)を提供します。 ホットフィックスは包括的なものではなく、最新のリリースにアップグレードして解決されるすべてのセキュリティ問題を解決するものではありません。
 
 ## 拡張サポート
 
@@ -43,7 +43,7 @@ Adobeでは、Adobe Commerceのサポート期間が3年間または延長され
 
 >[!NOTE]
 >
->Adobeでは、すべてのユーザーが安全でサポートされたプラットフォームを利用できるよう、Adobe Commerce on Cloudの強制的なバージョンアップポリシーを導入しています。 2027年6月1日（PT）以降、Adobeは、サポートされていないCommerce バージョンを実行しているCloud環境を管理しなくなり、Adobe Commerce プラットフォームとそのユーザーのセキュリティを保証するために適切な対応が必要になります。 **&#x200B;**&#x200B;これには、影響を受けるインフラストラクチャへのトラフィックの一時停止が含まれます。 その結果、コマースストアフロントがオフラインになります。 Cloudで実行する場合は、リリースラインの延長サポートの公開日[終了日](lifecycle-policy.md#end-of-support-dates)までに、サポートされているAdobe Commerce バージョンに移行するか、[!DNL Adobe Commerce as a Cloud Service]に移行する必要があります。 バージョン 2.4.4から2.4.9を使用している場合は、環境に適用される特定のアクションと期限について、[&#x200B; セキュリティとコンプライアンスに関する通知](security-enforcement-policy.md)を参照してください。
+>Adobeでは、すべてのユーザーが安全でサポートされたプラットフォームを利用できるよう、Adobe Commerce on Cloudの強制的なバージョンアップポリシーを導入しています。 2027年6月1日（PT）以降、Adobeは、サポートされていないCommerce バージョンを実行しているCloud環境を管理しなくなり、Adobe Commerce プラットフォームとそのユーザーのセキュリティを保証するために適切な対応が必要になります。 ****&#x200B;これには、影響を受けるインフラストラクチャへのトラフィックの一時停止が含まれます。 その結果、コマースストアフロントがオフラインになります。 Cloudで実行する場合は、リリースラインの延長サポートの公開日[終了日](lifecycle-policy.md#end-of-support-dates)までに、サポートされているAdobe Commerce バージョンに移行するか、[!DNL Adobe Commerce as a Cloud Service]に移行する必要があります。 バージョン 2.4.4から2.4.9を使用している場合は、環境に適用される特定のアクションと期限について、[ セキュリティとコンプライアンスに関する通知](security-enforcement-policy.md)を参照してください。
 
 ## セキュリティのみの移行期間
 
@@ -181,7 +181,7 @@ Adobe Commerce 2.4.6の場合、2027年第3四半期には、8月31日までの�
 
 ## プラットフォームの依存関係
 
-サポート対象のCommerce リリースを維持するには、サポート対象のプラットフォームの依存関係も必要です。 Adobeでは、Adobe Commerceのサポート期間が3年または延長されている間にサポート終了に達する可能性のある、サードパーティサービスおよびソフトウェアの依存関係（MariaDB、OpenSearch、Redis、Valkey、RabbitMQなど）に対するセキュリティおよび品質修正は提供されません。 詳しくは、[共有責任セキュリティと運用モデル &#x200B;](../security-and-compliance/shared-responsibility.md)を参照してください。
+サポート対象のCommerce リリースを維持するには、サポート対象のプラットフォームの依存関係も必要です。 Adobeでは、Adobe Commerceのサポート期間が3年または延長されている間にサポート終了に達する可能性のある、サードパーティサービスおよびソフトウェアの依存関係（MariaDB、OpenSearch、Redis、Valkey、RabbitMQなど）に対するセキュリティおよび品質修正は提供されません。 詳しくは、[共有責任セキュリティと運用モデル ](../security-and-compliance/shared-responsibility.md)を参照してください。
 
 お客様は、積極的にサポートされているバージョンに対するすべてのサードパーティの依存関係とプラットフォームサービスを維持する責任があります。 テストおよびサポートされているサードパーティ製テクノロジーの完全な一覧については、[必要システム構成](../installation/system-requirements.md)を参照してください。
 
@@ -206,7 +206,7 @@ Adobe Commerce 2.4.6の場合、2027年第3四半期には、8月31日までの�
 
 >[!IMPORTANT]
 >
->**PCI コンプライアンス通知：** PCI コンプライアンスは、販売者が評価する責任です。 Adobeでは、影響を受けるバージョンのマーチャントは、適格なセキュリティ担当者と相談し、サポート対象のCommerce バージョンとサポート対象のPHP バージョンへの移行を優先することを強くお勧めします。 PHP サポートのタイムラインについては、[PHP サポート対象バージョン &#x200B;](https://www.php.net/supported-versions.php)および[PHP提供終了](https://www.php.net/eol.php)を参照してください。
+>**PCI コンプライアンス通知：** PCI コンプライアンスは、販売者が評価する責任です。 Adobeでは、影響を受けるバージョンのマーチャントは、適格なセキュリティ担当者と相談し、サポート対象のCommerce バージョンとサポート対象のPHP バージョンへの移行を優先することを強くお勧めします。 PHP サポートのタイムラインについては、[PHP サポート対象バージョン ](https://www.php.net/supported-versions.php)および[PHP提供終了](https://www.php.net/eol.php)を参照してください。
 
 ## アップグレードと移行のオプション
 
@@ -221,7 +221,7 @@ Adobe Commerce 2.4.6の場合、2027年第3四半期には、8月31日までの�
 - Adobeの最新機能である、AIを活用したマーチャンダイジング、コンポーザブルストアフロントアーキテクチャ、Adobe Experience Cloudとのネイティブ統合にアクセスできます。
 - 定期的なアップグレードサイクルを排除できます。
 
-移行の評価を開始するには、Adobe アカウントチームにお問い合わせください。 詳しくは、[Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/ja/docs/commerce/cloud-service/overview)を参照してください。
+移行の評価を開始するには、Adobe アカウントチームにお問い合わせください。 詳しくは、[Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/overview)を参照してください。
 
 ### 代替パス：サポート対象のAdobe Commerce オンクラウド版またはオンプレミス リリースへのアップグレード
 
