@@ -35,7 +35,7 @@ QPTは、継続的なメンテナンスではなく、ターゲットを絞っ�
 
 QPTは、Adobe Commerceのアップグレード、セキュリティ更新手順、カスタム開発に代わるものではありません。
 
-品質パッチツールの使用方法については、[ テクニカルビデオ ](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html)をご覧ください。
+品質パッチツールの使用方法については、[&#x200B; テクニカルビデオ &#x200B;](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html)をご覧ください。
 
 >[!INFO]
 >
@@ -112,7 +112,7 @@ Adobe Commerce 2.3.5.
 
 >[!WARNING]
 >
->本番環境にデプロイする前に、開発環境またはステージング環境でパッチをテストします。 パッチを適用する前にバックアップを作成します。 [ ファイルシステム、メディア、データベースのバックアップとロールバック ](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html)を参照してください。
+>本番環境にデプロイする前に、開発環境またはステージング環境でパッチをテストします。 パッチを適用する前にバックアップを作成します。 [&#x200B; ファイルシステム、メディア、データベースのバックアップとロールバック &#x200B;](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html)を参照してください。
 
 パッチを適用する前に、パッチの説明を確認して、問題が環境に影響を与えるかどうかを判断します。
 
@@ -136,13 +136,13 @@ Adobe Commerce 2.3.5.
 
 >[!INFO]
 >
->新しいAdobe Commerce バージョンにアップグレードした後、そのバージョンに含まれていないパッチを再適用します。 アップグレード後に[ パッチを再適用するを参照してください](#re-apply-patches-after-an-upgrade)。 アップグレードする前に、Adobeでは、プロジェクトに適用されたパッチの記録を保持することをお勧めします。 このレコードは、アップグレード後に再適用する必要があるパッチを特定するのに役立ちます。
+>新しいAdobe Commerce バージョンにアップグレードした後、そのバージョンに含まれていないパッチを再適用します。 アップグレード後に[&#x200B; パッチを再適用するを参照してください](#re-apply-patches-after-an-upgrade)。 アップグレードする前に、Adobeでは、プロジェクトに適用されたパッチの記録を保持することをお勧めします。 このレコードは、アップグレード後に再適用する必要があるパッチを特定するのに役立ちます。
 
 ## 個々のパッチを元に戻す
 
 >[!WARNING]
 >
->実稼動にデプロイする前に、開発環境またはステージング環境でパッチのリバージョンをテストします。 パッチを元に戻す前にバックアップを作成します。 [ ファイルシステム、メディア、データベースのバックアップとロールバック ](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html)を参照してください。
+>実稼動にデプロイする前に、開発環境またはステージング環境でパッチのリバージョンをテストします。 パッチを元に戻す前にバックアップを作成します。 [&#x200B; ファイルシステム、メディア、データベースのバックアップとロールバック &#x200B;](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html)を参照してください。
 
 1つのパッチを元に戻すには、次のコマンドを実行します。ここで、`ACP2E-XXXX`はステータステーブルで指定されたパッチ IDです。
 
