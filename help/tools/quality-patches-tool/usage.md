@@ -35,12 +35,12 @@ QPTは、継続的なメンテナンスではなく、ターゲットを絞っ�
 
 QPTは、Adobe Commerceのアップグレード、セキュリティ更新手順、カスタム開発に代わるものではありません。
 
-品質パッチツールの使用方法については、[&#x200B; テクニカルビデオ &#x200B;](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html)をご覧ください。
+品質パッチツールの使用方法については、[&#x200B; テクニカルビデオ &#x200B;](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html?lang=ja)をご覧ください。
 
 >[!INFO]
 >
 >Adobe Commerce プロジェクトにパッチを適用する手順については、[個別のパッチを適用](#apply-individual-patches)を参照してください。
->「[[!DNL Quality Patches Tool]: パッチの検索](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)」を参照して、リリースされたパッチとサポートされているAdobe Commerce バージョンを表示します。
+>「[[!DNL Quality Patches Tool]: パッチの検索](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ja)」を参照して、リリースされたパッチとサポートされているAdobe Commerce バージョンを表示します。
 
 >[!WARNING]
 >
@@ -89,7 +89,7 @@ Adobe Commerce 2.3.5.
 
 | タイプ | 説明 |
 |--- |--- |
-| オプション | [!DNL Quality Patches Tool]および[Commerce on Cloud Infrastructure ガイド/パッチを適用](https://experienceleague.adobe.com/docs/commerce-cloud-service/user-guide/develop/upgrade/apply-patches.html) パッケージのすべてのパッチは、Adobe Commerce インストールではオプションです。 |
+| オプション | [!DNL Quality Patches Tool]および[Commerce on Cloud Infrastructure ガイド/パッチを適用](https://experienceleague.adobe.com/docs/commerce-cloud-service/user-guide/develop/upgrade/apply-patches.html?lang=ja) パッケージのすべてのパッチは、Adobe Commerce インストールではオプションです。 |
 | 非推奨 | 使用を推奨されなくなったパッチで、通常は代替パッチに置き換えられたものです。 パッチを適用した場合は、元に戻すことをお勧めします。 パッチを元に戻すと、ステータステーブルから削除されます。 |
 
 ### パッチステータス
@@ -112,7 +112,7 @@ Adobe Commerce 2.3.5.
 
 >[!WARNING]
 >
->本番環境にデプロイする前に、開発環境またはステージング環境でパッチをテストします。 パッチを適用する前にバックアップを作成します。 [&#x200B; ファイルシステム、メディア、データベースのバックアップとロールバック &#x200B;](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html)を参照してください。
+>本番環境にデプロイする前に、開発環境またはステージング環境でパッチをテストします。 パッチを適用する前にバックアップを作成します。 [&#x200B; ファイルシステム、メディア、データベースのバックアップとロールバック &#x200B;](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=ja)を参照してください。
 
 パッチを適用する前に、パッチの説明を確認して、問題が環境に影響を与えるかどうかを判断します。
 
@@ -142,7 +142,7 @@ Adobe Commerce 2.3.5.
 
 >[!WARNING]
 >
->実稼動にデプロイする前に、開発環境またはステージング環境でパッチのリバージョンをテストします。 パッチを元に戻す前にバックアップを作成します。 [&#x200B; ファイルシステム、メディア、データベースのバックアップとロールバック &#x200B;](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html)を参照してください。
+>実稼動にデプロイする前に、開発環境またはステージング環境でパッチのリバージョンをテストします。 パッチを元に戻す前にバックアップを作成します。 [&#x200B; ファイルシステム、メディア、データベースのバックアップとロールバック &#x200B;](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=ja)を参照してください。
 
 1つのパッチを元に戻すには、次のコマンドを実行します。ここで、`ACP2E-XXXX`はステータステーブルで指定されたパッチ IDです。
 

@@ -52,4 +52,4 @@ QPT パッチは品質の問題に対処し、必要なセキュリティアッ�
 * 品質パッチツールのリリースノート {#quality-patches-tool-release-notes}
   * [品質パッチツール v1.0.3-1.0.26 リリースノート](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
   * [品質パッチツール v1.1.0-1.1.X リリースノート](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
-  * [[!DNL Quality Patches Tool]: パッチの検索](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)
+  * [[!DNL Quality Patches Tool]: パッチの検索](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ja)
