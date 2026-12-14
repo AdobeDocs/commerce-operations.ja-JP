@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: c4cf8355145c99133491607680cbb985d6151fc2
+source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
 workflow-type: tm+mt
-source-wordcount: '755'
+source-wordcount: '758'
 ht-degree: 0%
 ---
 # 概要：[!DNL Quality Patches Tool] （QPT） v1.1.87
@@ -74,7 +74,7 @@ QPT v1.1.87には、次のパッチが含まれています。
 1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)**：更新がアカウントフィールドのみを変更する場合でも、お客様の保存されたアドレス数が増えるにつれてupdateCustomerV2 GraphQLの突然変異が応答に時間がかかる問題を修正しました。
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**：税率を作成または編集する際にPHP 8.5非推奨エラーが表示される問題を修正します。
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: APIを介して部分的な顧客アカウントを更新すると、これらの属性がリクエストに含まれていない場合でも、顧客属性がデフォルト値でリセットされる問題を修正しました。
-1. **ACP2E-5367**：顧客セグメントに一致するゲスト訪問者が不要な&#x200B;**[!UICONTROL Full Page Cache]**&#x200B;の断片化を引き起こす問題を修正します。
+1. **[ACP2E-5367](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)**：顧客セグメントに一致するゲスト訪問者が不要なフルページキャッシュの断片化を引き起こす問題を修正します。
 1. **ACP2E-5375**：同じデータベーステーブルのサブスクリプションに対する同時更新が、データベースのデッドロックまたは&#x200B;*トリガーが既に存在する* エラーで失敗する可能性がある問題を修正します。
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**：変数を含む電子メールテンプレートをプレビューするとエラーが発生する問題を修正します。
 1. **ACP2E-5390**: URL キーの変更後の古いストアビューのURL パス、URL キーを&#x200B;**[!UICONTROL Use Default Value]**&#x200B;にリセットする際の不正なURL パス更新、URLの再書き込みが多いストア内のカテゴリを移動する際のエラー、移動されたカテゴリとそのサブカテゴリのURL パス再計算の欠落など、カテゴリ URL管理に関する問題を修正しました。
