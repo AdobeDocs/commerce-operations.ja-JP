@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 804108491f78be04dcd4d027c46be35701959c6f
+source-git-commit: 5e568796537da1e5ec6901ab1929e3148497bee6
 workflow-type: tm+mt
 source-wordcount: '754'
 ht-degree: 0%
@@ -81,7 +81,7 @@ QPT v1.1.87には、次のパッチが含まれています。
 1. **ACP2E-5326**：親カテゴリのURL キーをストアビューのデフォルト値に戻すと、サブカテゴリ URL パスがすべてのストアビューで使用される値に一致する場合でも、サブカテゴリに独自のURL キーが上書きされない問題を修正しました。
 1. **ACP2E-5411**：企業ユーザーのアクティブなアクセストークンが、アカウント情報を保存すると予期せず取り消される問題を修正します。
 1. **ACP2E-5441**: **[!UICONTROL Display Product Prices in Catalog]**&#x200B;と&#x200B;**[!UICONTROL Display Shipping Amount]**&#x200B;の両方が`Including Tax`に設定されている場合に、GraphQLの商品価格が税金なしで返される問題を修正します。
-1. **ACP2E-5457**：同時注文処理中に&#x200B;**[!UICONTROL Manage Stock]**&#x200B;が無効になっている場合に、顧客が製品のチェックアウトを完了できない問題を修正します。
+1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**：同時注文処理中に&#x200B;**[!UICONTROL Manage Stock]**&#x200B;が無効になっている場合に、顧客が製品のチェックアウトを完了できない問題を修正します。
 1. **ACP2E-5477**：共有カタログを更新すると、カテゴリ権限が同時に処理されるときにロックの待機タイムアウトが発生する可能性がある問題を修正します。
 1. **ACP2E-5496**：交渉可能な見積の注文概要で、チェックアウトで交渉済みの$0.00の配送料ではなく、元の配送料が表示される問題を修正します。
 1. **ACP2E-5498**: **[!UICONTROL Show Telephone]**&#x200B;が`Optional`に設定されている場合でも、GraphQLからカートに請求先住所または配送先住所を設定するリクエストが電話番号を省略すると拒否される問題を修正しました。
