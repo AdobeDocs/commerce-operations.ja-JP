@@ -4,9 +4,9 @@ user-guide-description: Adobe Commerceで使用できるさまざまなツール
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 804108491f78be04dcd4d027c46be35701959c6f
+source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
 workflow-type: tm+mt
-source-wordcount: '11840'
+source-wordcount: '11876'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,9 @@ ht-degree: 0%
       - [ACP2E-5050：管理者にRMAを表示または保存すると、アクションログレポートにRMA番号が表示されない](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [概要： [!DNL Quality Patches Tool]  （QPT） v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5367：顧客セグメントに一致するゲスト訪問者のフルページキャッシュの断片化](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)
+      - [ACP2E-5346：顧客のアドレス数が増えるほど、UpdateCustomerV2の突然変異応答時間が増加する](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)
+      - [ACP2E-5457：同時注文処理中にチェックアウトが失敗し、在庫の管理が無効になる](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)
       - [ACP2E-5379：変数を含むメールテンプレートをプレビューする際にエラーが発生する](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)
       - [ACP2E-5510：変更ログテーブルエラーが欠落して、インデクサーがスケジュールによる更新に切り替えられない](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)
       - [ACP2E-5305：税率の作成または編集時にPHP 8.5非推奨エラーが発生する](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)
