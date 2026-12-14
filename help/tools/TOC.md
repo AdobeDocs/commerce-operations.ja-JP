@@ -4,9 +4,9 @@ user-guide-description: Adobe Commerceで使用できるさまざまなツール
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 4a626a71013be5e53d4b5fa65ca2f2ce3bb252d5
+source-git-commit: 804108491f78be04dcd4d027c46be35701959c6f
 workflow-type: tm+mt
-source-wordcount: '11814'
+source-wordcount: '11840'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,8 @@ ht-degree: 0%
       - [ACP2E-5050：管理者にRMAを表示または保存すると、アクションログレポートにRMA番号が表示されない](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [概要： [!DNL Quality Patches Tool]  （QPT） v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5379：変数を含むメールテンプレートをプレビューする際にエラーが発生する](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)
+      - [ACP2E-5510：変更ログテーブルエラーが欠落して、インデクサーがスケジュールによる更新に切り替えられない](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)
       - [ACP2E-5305：税率の作成または編集時にPHP 8.5非推奨エラーが発生する](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)
       - [ACP2E-5257：大きな商品カタログを持つ店舗で共有カタログを使用してカートに追加する速度が遅い](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)
       - [ACP2E-5320: APIによる部分的な顧客アップデートにより、属性がデフォルト値にリセットされる](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)
