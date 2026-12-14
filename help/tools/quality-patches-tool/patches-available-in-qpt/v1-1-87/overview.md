@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: ab5b4e397517f00795f2b26bbc8b53c7ddf33d7c
+source-git-commit: 4a626a71013be5e53d4b5fa65ca2f2ce3bb252d5
 workflow-type: tm+mt
 source-wordcount: '754'
 ht-degree: 0%
@@ -71,7 +71,7 @@ QPT v1.1.87には、次のパッチが含まれています。
 1. **ACP2E-5252**：特定のストアビューの製品を、権限が制限された管理者ユーザーとして保存すると、グローバルスコープでステータスが設定されていて変更されていなかったにもかかわらず、製品を無効にできる問題を修正しました。
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**：共有カタログを使用している顧客、特に大規模な商品カタログまたは多くの共有カタログの割り当てを持つ店舗で、カートへの商品の追加が遅くなる問題を修正します。
 1. **ACP2E-5278**: [!DNL Advanced Reporting]の大規模なデータセットの書き出しが失敗する問題を修正します。
-1. **ACP2E-5305**：税率を作成または編集する際にPHP 8.5非推奨エラーが表示される問題を修正します。
+1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**：税率を作成または編集する際にPHP 8.5非推奨エラーが表示される問題を修正します。
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: APIを介して部分的な顧客アカウントを更新すると、これらの属性がリクエストに含まれていない場合でも、顧客属性がデフォルト値でリセットされる問題を修正しました。
 1. **ACP2E-5346**：更新がアカウントフィールドのみを変更する場合でも、お客様の保存されたアドレス数が増えると、`updateCustomerV2` GraphQLの変異が応答に時間がかかる問題を修正しました。
 1. **ACP2E-5367**：顧客セグメントに一致するゲスト訪問者が不要な&#x200B;**[!UICONTROL Full Page Cache]**&#x200B;の断片化を引き起こす問題を修正します。
