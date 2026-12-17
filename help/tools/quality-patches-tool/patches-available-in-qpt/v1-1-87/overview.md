@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 9036782395d776f6dcb60155b34b736c2376f62b
+source-git-commit: 2d67f866dc43ad4f7f76f804869c38b5a95c9f65
 workflow-type: tm+mt
 source-wordcount: '757'
 ht-degree: 0%
@@ -77,7 +77,7 @@ QPT v1.1.87には、次のパッチが含まれています。
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: APIを介して部分的な顧客アカウントを更新すると、これらの属性がリクエストに含まれていない場合でも、顧客属性がデフォルト値でリセットされる問題を修正しました。
 1. **[ACP2E-5367](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)**：顧客セグメントに一致するゲスト訪問者が不要なフルページキャッシュの断片化を引き起こす問題を修正します。
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**：変数を含む電子メールテンプレートをプレビューするとエラーが発生する問題を修正します。
-1. **ACP2E-5390**: URL キーの変更後の古いストアビューのURL パス、URL キーを&#x200B;**[!UICONTROL Use Default Value]**&#x200B;にリセットする際の不正なURL パス更新、URLの再書き込みが多いストア内のカテゴリを移動する際のエラー、移動されたカテゴリとそのサブカテゴリのURL パス再計算の欠落など、カテゴリ URL管理に関する問題を修正しました。
+1. **[ACP2E-5390](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)**: URL キーの変更後の古いストアビューのURL パス、URL キーを&#x200B;**[!UICONTROL Use Default Value]**&#x200B;にリセットする際の不正なURL パス更新、URLの再書き込みが多いストア内のカテゴリを移動する際のエラー、移動されたカテゴリとそのサブカテゴリのURL パス再計算の欠落など、カテゴリ URL管理に関する問題を修正しました。
 1. **ACP2E-5326**：親カテゴリのURL キーをストアビューのデフォルト値に戻すと、サブカテゴリ URL パスがすべてのストアビューで使用される値に一致する場合でも、サブカテゴリに独自のURL キーが上書きされない問題を修正しました。
 1. **ACP2E-5411**：企業ユーザーのアクティブなアクセストークンが、アカウント情報を保存すると予期せず取り消される問題を修正します。
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**: **[!UICONTROL Display Product Prices in Catalog]**&#x200B;と&#x200B;**[!UICONTROL Display Shipping Amount]**&#x200B;の両方が`Including Tax`に設定されている場合に、GraphQLの商品価格が税金なしで返される問題を修正します。
