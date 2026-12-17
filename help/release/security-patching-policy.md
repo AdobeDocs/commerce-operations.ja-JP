@@ -43,7 +43,7 @@ ht-degree: 0%
 2027年1月から、Adobe Commerceは、各リリースラインのライフサイクルステージに応じたセキュリティ修正を提供します。
 
 - **標準または拡張サポート：** Composerを通じて提供される月次の累積セキュリティパッチリリース （`-pN`）。 Common Vulnerability Scoring System （CVSS）スコアが高い重大な脆弱性がある場合、Adobeはオプションの独立した重大なセキュリティ修正もリリースします。
-- **セキュリティのみの移行期間：** Adobe Commerce 2.4.4および2.4.5に対する限定的な累積的でない分離セキュリティパッチは、拡張サポート終了後、各リリースラインの[ セキュリティのみの移行期間](lifecycle-policy.md#security-only-transitional-period)にのみ利用できます。 Adobe Commerce 2.4.6では、移行期間中に代わりにセキュリティのみの`-pN` リリースを受け取ります。
+- **セキュリティのみの移行期間：** Adobe Commerce 2.4.4および2.4.5に対する限定的な累積的でない分離セキュリティパッチは、拡張サポート終了後、各リリースラインの[&#x200B; セキュリティのみの移行期間](lifecycle-policy.md#security-only-transitional-period)にのみ利用できます。 Adobe Commerce 2.4.6では、移行期間中に代わりにセキュリティのみの`-pN` リリースを受け取ります。
 
 ## 毎月のセキュリティパッチリリース
 
@@ -61,7 +61,7 @@ Adobe Commerce 2.4.6は、個別のセキュリティパッチではなく、セ
 
 ## セキュリティのみの移行期間中に分離されたセキュリティパッチ
 
-2027年1月以降、分離されたセキュリティパッチは、延長サポート終了後、それぞれの[ セキュリティのみの移行期間](lifecycle-policy.md#security-only-transitional-period)にAdobe Commerce 2.4.4および2.4.5でのみ使用できるようになります。
+2027年1月以降、分離されたセキュリティパッチは、延長サポート終了後、それぞれの[&#x200B; セキュリティのみの移行期間](lifecycle-policy.md#security-only-transitional-period)にAdobe Commerce 2.4.4および2.4.5でのみ使用できるようになります。
 
 分離されたセキュリティパッチには、完全なComposer パッケージではなく、特定のcode-diff ファイルとして配信される、1つ以上の特定のセキュリティ脆弱性を解決するために必要なコードのみが含まれます。
 
@@ -80,9 +80,9 @@ Adobe Commerce 2.4.6は、個別のセキュリティパッチではなく、セ
 
 ### 標準または拡張サポートのリリースライン
 
-1. リリースラインの[ リリーススケジュール ](schedule.md)、セキュリティ情報、リリースノートを確認します。
+1. リリースラインの[&#x200B; リリーススケジュール &#x200B;](schedule.md)、セキュリティ情報、リリースノートを確認します。
 
-1. Composerを使用して、[ セキュリティパッチアップグレード手順](../upgrade/implementation/perform-upgrade.md#example---security-patch)に従って、最新の月次`-pN` リリースにアップグレードします。
+1. Composerを使用して、[&#x200B; セキュリティパッチアップグレード手順](../upgrade/implementation/perform-upgrade.md#example---security-patch)に従って、最新の月次`-pN` リリースにアップグレードします。
 
 1. 実稼動にデプロイする前に、ステージングでアップグレードを検証します。
 
@@ -92,14 +92,14 @@ Adobe Commerce 2.4.6は、個別のセキュリティパッチではなく、セ
 
 ### セキュリティのみの移行期間に行をリリース
 
-Adobe Commerce 2.4.6の場合、[ セキュリティパッチアップグレード手順](../upgrade/implementation/perform-upgrade.md#example---security-patch)に従って、Composerを通じて最新のセキュリティ専用`-pN` リリースにアップグレードします。 実稼動にデプロイする前に、ステージングでアップグレードを検証します。
+Adobe Commerce 2.4.6の場合、[&#x200B; セキュリティパッチアップグレード手順](../upgrade/implementation/perform-upgrade.md#example---security-patch)に従って、Composerを通じて最新のセキュリティ専用`-pN` リリースにアップグレードします。 実稼動にデプロイする前に、ステージングでアップグレードを検証します。
 
 次の個別のセキュリティパッチの手順は、Adobe Commerce 2.4.4および2.4.5にのみ適用されます。
 
 1. **実施要件を確認してください。** リリースラインがセキュリティのみの移行期間内であることを確認します。
 1. **セキュリティ情報とインストール手順を確認します。** 影響を受ける脆弱性、コンポーネント、およびパッチの前提条件を特定します。
 1. **ベースラインバージョンを確認します。** 分離されたセキュリティパッチは、該当するリリースラインの最新のセキュリティパッチリリース（最新バージョン `-p`）に対してのみテストされます。 分離されたパッチを適用する前に、ベースラインにアップグレードしてください。
-1. **インストール済みの修正を確認します。** インストール済みのパッチと見つからないパッチを特定するには、[Commerce Version Tool](../tools/commerce-version-tool/intro.md)を使用します。 クラウドのお客様は、既に含まれている可能性のある修正プログラムを手動で適用する前に、インストール済みの[Cloud Patches for Commerce バージョン ](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/release-notes/cloud-patches#latest)を確認する必要があります。
+1. **インストール済みの修正を確認します。** インストール済みのパッチと見つからないパッチを特定するには、[Commerce Version Tool](../tools/commerce-version-tool/intro.md)を使用します。 クラウドのお客様は、既に含まれている可能性のある修正プログラムを手動で適用する前に、インストール済みの[Cloud Patches for Commerce バージョン &#x200B;](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/release-notes/cloud-patches#latest)を確認する必要があります。
 1. **適用可能なすべてのパッチを順番に適用します。** インストール手順に従い、インストール済みのコンポーネントバージョンに一致するファイルを使用します。 最新の分離されたパッチのみを適用すると、以前の修正は含まれません。
 1. **検証してデプロイします。** ステージングでテストし、通常の変更プロセスをデプロイし、結果として得られるパッチステータスを検証します。
 
