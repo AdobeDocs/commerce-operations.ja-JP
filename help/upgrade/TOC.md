@@ -59,4 +59,4 @@ ht-degree: 5%
 - リソース {#resources}
   - [関連リソース](resources/recommended-reading.md)
   - [Adobe Adobe Commerceによるプラットフォームの近代化](resources/recommended-upgrade-paths.md)
-- [業務ガイドに戻る](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html)
+- [業務ガイドに戻る](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html?lang=ja)

@@ -97,4 +97,4 @@ Commerce Upgrade Toolkitでは、[Upgrade Compatibility Tool](../upgrade-compati
 - [ツールキット設定ガイド](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md)
 - [ツールキットの問題を報告](https://github.com/adobe/commerce-upgrade-toolkit/issues)
 
-公開する問題には、顧客コード、認証情報、個人データ、機密情報を含めないでください。 [Adobeのセキュリティレポートチャネル &#x200B;](https://helpx.adobe.com/security/alertus.html)を通じて、疑わしい脆弱性を報告します。
+公開する問題には、顧客コード、認証情報、個人データ、機密情報を含めないでください。 [Adobeのセキュリティレポートチャネル &#x200B;](https://helpx.adobe.com/jp/security/alertus.html)を通じて、疑わしい脆弱性を報告します。
