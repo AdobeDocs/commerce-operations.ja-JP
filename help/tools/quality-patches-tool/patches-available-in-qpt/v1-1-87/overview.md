@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
+source-git-commit: 3fde5388343e3a693a6ec807b11f7522e04ebd33
 workflow-type: tm+mt
-source-wordcount: '758'
+source-wordcount: '777'
 ht-degree: 0%
 ---
 # 概要：[!DNL Quality Patches Tool] （QPT） v1.1.87
@@ -67,7 +67,7 @@ ht-degree: 0%
 QPT v1.1.87には、次のパッチが含まれています。
 
 1. **AC-17867**:Adobe Commerce 2.4.9へのアップグレード後、従来の[!DNL Redis]、[!DNL Valkey]、ファイル、およびL1/L2 キャッシュ設定が機能しなくなる問題を修正します。
-1. **ACP2E-5167**：構成が変更されていない場合でも、デプロイメント中に[!DNL Customer Grid] インデクサーが無効になり、不要な完全なインデックス再作成がトリガーされる問題を修正します。
+1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)**：構成が変更されていない場合でも、デプロイメント中に[!DNL Customer Grid] インデクサーが無効になり、不要な完全なインデックス再作成がトリガーされる問題を修正します。
 1. **ACP2E-5252**：特定のストアビューの製品を、権限が制限された管理者ユーザーとして保存すると、グローバルスコープでステータスが設定されていて変更されていなかったにもかかわらず、製品を無効にできる問題を修正しました。
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**：共有カタログを使用している顧客、特に大規模な商品カタログまたは多くの共有カタログの割り当てを持つ店舗で、カートへの商品の追加が遅くなる問題を修正します。
 1. **ACP2E-5278**: [!DNL Advanced Reporting]の大規模なデータセットの書き出しが失敗する問題を修正します。
@@ -80,18 +80,19 @@ QPT v1.1.87には、次のパッチが含まれています。
 1. **ACP2E-5390**: URL キーの変更後の古いストアビューのURL パス、URL キーを&#x200B;**[!UICONTROL Use Default Value]**&#x200B;にリセットする際の不正なURL パス更新、URLの再書き込みが多いストア内のカテゴリを移動する際のエラー、移動されたカテゴリとそのサブカテゴリのURL パス再計算の欠落など、カテゴリ URL管理に関する問題を修正しました。
 1. **ACP2E-5326**：親カテゴリのURL キーをストアビューのデフォルト値に戻すと、サブカテゴリ URL パスがすべてのストアビューで使用される値に一致する場合でも、サブカテゴリに独自のURL キーが上書きされない問題を修正しました。
 1. **ACP2E-5411**：企業ユーザーのアクティブなアクセストークンが、アカウント情報を保存すると予期せず取り消される問題を修正します。
-1. **ACP2E-5441**: **[!UICONTROL Display Product Prices in Catalog]**&#x200B;と&#x200B;**[!UICONTROL Display Shipping Amount]**&#x200B;の両方が`Including Tax`に設定されている場合に、GraphQLの商品価格が税金なしで返される問題を修正します。
+1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**: **[!UICONTROL Display Product Prices in Catalog]**&#x200B;と&#x200B;**[!UICONTROL Display Shipping Amount]**&#x200B;の両方が`Including Tax`に設定されている場合に、GraphQLの商品価格が税金なしで返される問題を修正します。
+1. **ACP2E-5457**：同時注文処理中に&#x200B;**[!UICONTROL Manage Stock]**&#x200B;が無効になっている場合に、顧客が製品のチェックアウトを完了できない問題を修正します。
+1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**：共有カタログを更新すると、カテゴリ権限が同時に処理されるときにロックの待機タイムアウトが発生する問題を修正します。
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**：同時注文処理中に&#x200B;**[!UICONTROL Manage Stock]**&#x200B;が無効になっている場合に、顧客が製品のチェックアウトを完了できない問題を修正します。
-1. **ACP2E-5477**：共有カタログを更新すると、カテゴリ権限が同時に処理されるときにロックの待機タイムアウトが発生する可能性がある問題を修正します。
 1. **ACP2E-5496**：交渉可能な見積の注文概要で、チェックアウトで交渉済みの$0.00の配送料ではなく、元の配送料が表示される問題を修正します。
 1. **ACP2E-5498**: **[!UICONTROL Show Telephone]**&#x200B;が`Optional`に設定されている場合でも、GraphQLからカートに請求先住所または配送先住所を設定するリクエストが電話番号を省略すると拒否される問題を修正しました。
 1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**：必要な変更ログテーブルが見つからないというエラーが発生して、**[!UICONTROL Update on Save]**&#x200B;から&#x200B;**[!UICONTROL Update by Schedule]**&#x200B;へのインデクサーの切り替えに失敗する問題を修正します。
 1. **ACP2E-5522**: `X-Adobe-Company` ヘッダーがリクエストに含まれている場合、`updateCustomerV2` GraphQLの突然変異がデフォルト以外のweb サイトのお客様のカスタム属性値を保存しない問題を修正しました。
-1. **ACP2E-5532**：多くのお客様セグメントと、お客様セグメントに基づくカート価格ルールの割引が多い店舗で、GraphQLのカート操作が遅く応答し、対象となる商品がカートに追加されたりカートから削除されたりすると更新されない問題を修正します。
+1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)**：多くのお客様セグメントと、お客様セグメントに基づくカート価格ルールの割引が多い店舗で、GraphQLのカート操作が遅く応答し、対象となる商品がカートに追加されたりカートから削除されたりすると更新されない問題を修正します。
 1. **ACP2E-3493**: `persistent_clear_expired` cron ジョブの実行時に、期限切れの永続的な引用符がクリアされない問題を修正します。
-1. **ACP2E-5547**: ストアビューに対してプロダクト属性が明示的に空の場合に、カタログ価格ルールによって製品の価格がゼロに減少する問題を修正します。
+1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)**: ストアビューに対してプロダクト属性が明示的に空の場合に、カタログ価格ルールによって製品の価格がゼロに減少する問題を修正します。
 1. **ACP2E-5550**: ルールの優先順位が同じである場合に、設定可能な製品バリエーションで、一致するすべてのカタログ価格ルールの割引を受け取ることができない問題を修正します。
 1. **ACP2E-5240**：注文処理中にエラーが発生した場合に、一部の在庫予約がクリアされない問題を修正します。
-1. **AC-15054**：現在のweb サイトに割り当てられていない製品を引き続きカートに追加して購入できる問題を修正します。
+1. **[AC-15054](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054.md)**：現在のweb サイトに割り当てられていない製品を引き続きカートに追加して購入できる問題を修正します。
 
 左側のメニューを使用して、特定のパッチページに移動します。
