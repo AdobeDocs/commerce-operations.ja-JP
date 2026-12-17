@@ -29,7 +29,7 @@ Commerce Upgrade Toolkitでは、[Upgrade Compatibility Tool](../upgrade-compati
 
 ## 前提条件
 
-インストールには、次の要件が適用されます。 最初の評価に関する追加の要件は、[ コーディングエージェントでプロジェクトを開く](#open-the-project-in-your-coding-agent)の下に記載されています。
+インストールには、次の要件が適用されます。 最初の評価に関する追加の要件は、[&#x200B; コーディングエージェントでプロジェクトを開く](#open-the-project-in-your-coding-agent)の下に記載されています。
 
 | 要件 | 詳細 |
 | --- | --- |
@@ -69,7 +69,7 @@ Commerce Upgrade Toolkitでは、[Upgrade Compatibility Tool](../upgrade-compati
 | コーディングエージェント | ホスト上で、同じCommerce チェックアウトとインストール済みワークフローファイルにアクセスできます。 |
 | Magento、Composer、およびUCT コマンド | プロジェクトの既存の開発環境で、ワークフローによって検出されたコマンドラッパーを介して、または直接Linux シェルで。 |
 
-選択したオプションが完了したら、[ コーディングエージェントでプロジェクトを開く](#open-the-project-in-your-coding-agent)に進みます。
+選択したオプションが完了したら、[&#x200B; コーディングエージェントでプロジェクトを開く](#open-the-project-in-your-coding-agent)に進みます。
 
 ## オプション A: ホスト端末から設定する
 
@@ -91,7 +91,7 @@ Commerce Upgrade Toolkitでは、[Upgrade Compatibility Tool](../upgrade-compati
    aio --version
    ```
 
-   `aio`が既にインストールされている場合は、インストールをスキップして`aio --version`を実行します。 npmから`EACCES`が報告された場合は、`sudo`ではなく[ ユーザーホームのインストール手順](#install-adobe-io-cli)を使用してください。 これらの手順はホストでも機能します。
+   `aio`が既にインストールされている場合は、インストールをスキップして`aio --version`を実行します。 npmから`EACCES`が報告された場合は、`sudo`ではなく[&#x200B; ユーザーホームのインストール手順](#install-adobe-io-cli)を使用してください。 これらの手順はホストでも機能します。
 
 1. ツールキットプラグインをインストールし、セットアップが利用可能であることを確認します。
 
@@ -109,11 +109,11 @@ Commerce Upgrade Toolkitでは、[Upgrade Compatibility Tool](../upgrade-compati
    aio commerce upgrade tools-setup
    ```
 
-   プロジェクトのホストパスには、シンボリックリンクまたは親ディレクトリを含めずに使用します。 セットアップを実行する前に、`cd -P /path/to/commerce/project`を使用してリンクされたパスを解決します。 プロンプトが表示されたら、**[!UICONTROL GitHub Copilot]**&#x200B;または&#x200B;**[!UICONTROL Claude Code]**&#x200B;を選択します。 [ セットアップ出力の例](#example-setup-output)を参照してください。
+   プロジェクトのホストパスには、シンボリックリンクまたは親ディレクトリを含めずに使用します。 セットアップを実行する前に、`cd -P /path/to/commerce/project`を使用してリンクされたパスを解決します。 プロンプトが表示されたら、**[!UICONTROL GitHub Copilot]**&#x200B;または&#x200B;**[!UICONTROL Claude Code]**&#x200B;を選択します。 [&#x200B; セットアップ出力の例](#example-setup-output)を参照してください。
 
-プロジェクトのファイルシステムがセットアップで必要な保護された書き込みを提供できない場合は、ローカルボリュームまたはツールキットの[一時Linux コンテナフォールバック ](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md#fallback-temporary-linux-container)を使用します。 MacOSでは、一部のネットワークまたは外部ボリュームが、必要なinode ベースの`/.vol` パスをサポートしていません。
+プロジェクトのファイルシステムがセットアップで必要な保護された書き込みを提供できない場合は、ローカルボリュームまたはツールキットの[一時Linux コンテナフォールバック &#x200B;](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md#fallback-temporary-linux-container)を使用します。 MacOSでは、一部のネットワークまたは外部ボリュームが、必要なinode ベースの`/.vol` パスをサポートしていません。
 
-セットアップが完了したことを確認してから、[ コーディングエージェントでプロジェクトを開く](#open-the-project-in-your-coding-agent)に進みます。 オプション Bを完了する必要はありません。
+セットアップが完了したことを確認してから、[&#x200B; コーディングエージェントでプロジェクトを開く](#open-the-project-in-your-coding-agent)に進みます。 オプション Bを完了する必要はありません。
 
 ## オプション B: Linux開発コンテナ内で設定する
 
@@ -210,11 +210,11 @@ Commerce プロジェクトルートからセットアップを実行して、�
    aio commerce upgrade tools-setup --agent "GitHub Copilot"
    ```
 
-   Claude コードの場合は、`--agent "Claude Code"`を使用します。 [ セットアップ出力の例](#example-setup-output)を参照してください。
+   Claude コードの場合は、`--agent "Claude Code"`を使用します。 [&#x200B; セットアップ出力の例](#example-setup-output)を参照してください。
 
 CLIとプラグインは、Commerce ソースとは別に、コンテナユーザーのホームにインストールされます。 そのホームが保持されない場合は、コンテナの再作成後にCLIとプラグインを再インストールします。
 
-セットアップが完了したことを確認してから、[ コーディングエージェントでプロジェクトを開く](#open-the-project-in-your-coding-agent)に進みます。 オプション Aを完了する必要はありません。
+セットアップが完了したことを確認してから、[&#x200B; コーディングエージェントでプロジェクトを開く](#open-the-project-in-your-coding-agent)に進みます。 オプション Aを完了する必要はありません。
 
 ## コーディングエージェントでプロジェクトを開く
 
@@ -240,7 +240,7 @@ GitHub CopilotまたはClaude Codeで同じCommerce チェックアウトを開�
 
 最初の実行では、読み取り専用の互換性評価である評価フェーズが開始されます。 エージェントは、エディションとターゲットバージョンを要求するか、ターゲットを推奨します。 次のフェーズごとに`/upgrade-hop`を再度実行します。 ワークフロー全体について[使用とアップグレードのワークフロー](usage.md)を続行するか、いつでも`/upgrade-help`を実行して次の手順を確認します。
 
-また、「このプロジェクトをAdobe Commerce 2.4.9にアップグレードする」といった簡単な言葉で説明することもできます。 [自然言語プロンプト ](usage.md#use-natural-language-prompts)を参照してください。
+また、「このプロジェクトをAdobe Commerce 2.4.9にアップグレードする」といった簡単な言葉で説明することもできます。 [自然言語プロンプト &#x200B;](usage.md#use-natural-language-prompts)を参照してください。
 
 ## エディターの承認プロンプトを減らす（オプション）
 
@@ -279,9 +279,9 @@ aio commerce upgrade tools-setup
 
 設定は、プロジェクトが所有する手順と状態を保持し、管理ファイルの変更をレポートし、ダウングレードを拒否します。 プラグインのアップデートは、プロジェクトにインストールされたワークフローのアップデートとは別です。 プラグインを更新した後でプロジェクトの設定を再実行し、コーディングエージェントを再起動または再読み込みします。
 
-保存されたインストールを再開する前に、既存のエージェント セッションを停止し、ツールキットの[既存のインストール修復ガイダンス ](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/security-migration.md)を確認してください。 管理アセットを更新しても、以前に付与されたホスト権限が取り消されたり、すべてのレガシーフックが削除されたりすることはありません。
+保存されたインストールを再開する前に、既存のエージェント セッションを停止し、ツールキットの[既存のインストール修復ガイダンス &#x200B;](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/security-migration.md)を確認してください。 管理アセットを更新しても、以前に付与されたホスト権限が取り消されたり、すべてのレガシーフックが削除されたりすることはありません。
 
-インストールまたは更新が失敗した場合は、[ トラブルシューティング ](troubleshooting.md)を参照してください。
+インストールまたは更新が失敗した場合は、[&#x200B; トラブルシューティング &#x200B;](troubleshooting.md)を参照してください。
 
 ## セットアップ コマンド オプション {#setup-options}
 

@@ -37,7 +37,7 @@ ht-degree: 5%
   - [必要システム構成](upgrade-compatibility-tool/prerequisites.md)
   - [!DNL Upgrade Compatibility Tool]を使用 {#use-upgrade-compatibility-tool}
     - [コマンドラインインターフェイスでツールを実行する](upgrade-compatibility-tool/run.md)
-    - [ [!DNL Site-Wide Analysis Tool]との統合](upgrade-compatibility-tool/integrate-analysis-tool.md)
+    - [&#x200B; [!DNL Site-Wide Analysis Tool]との統合](upgrade-compatibility-tool/integrate-analysis-tool.md)
     - [Magento PHPStorm プラグイン内でツールを実行します](upgrade-compatibility-tool/run-configuration-phpstorm-plugin.md)
   - レポート {#reporting}
     - [レポート](upgrade-compatibility-tool/reports.md)

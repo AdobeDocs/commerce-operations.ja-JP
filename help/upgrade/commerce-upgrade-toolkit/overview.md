@@ -71,7 +71,7 @@ Commerce Upgrade Toolkitでは、[Upgrade Compatibility Tool](../upgrade-compati
 
 ## 基本を学ぶ
 
-1. 前提条件を確認し、ホスト端末（macOS、Linux、またはWSL）またはLinux開発コンテナ内から[ ツールキット ](installation.md)をインストールします。
+1. 前提条件を確認し、ホスト端末（macOS、Linux、またはWSL）またはLinux開発コンテナ内から[&#x200B; ツールキット &#x200B;](installation.md)をインストールします。
 1. GitHub CopilotまたはClaude Codeで同じCommerce チェックアウトを開きます。
 1. エージェント チャットで`/upgrade-hop`を実行します。 最初の実行は、読み取り専用の互換性評価から始まります。 計画、分析の各フェーズごとに、もう一度実行します。
 1. `/upgrade-hop-execute`を実行する前に結果を確認して、承認済みの変更を適用します。
@@ -84,9 +84,9 @@ Commerce Upgrade Toolkitでは、[Upgrade Compatibility Tool](../upgrade-compati
 
 | ガイド | 説明 |
 | --- | --- |
-| [ インストールとセットアップ ](installation.md) | 開発環境の要件、CLIのインストール、エージェントの設定、検証、および更新。 |
+| [&#x200B; インストールとセットアップ &#x200B;](installation.md) | 開発環境の要件、CLIのインストール、エージェントの設定、検証、および更新。 |
 | [使用状況とアップグレードのワークフロー](usage.md) | 評価、計画、ホップ分析、承認済み実行、自然言語プロンプト、承認、レポート、デプロイメントの準備。 |
-| [ トラブルシューティング ](troubleshooting.md) | インストール、環境、UCT証拠、および中断された更新の回復。 |
+| [&#x200B; トラブルシューティング &#x200B;](troubleshooting.md) | インストール、環境、UCT証拠、および中断された更新の回復。 |
 | [既知の制限事項と考慮事項](limitations.md) | プラットフォームの境界、不完全な評価、承認、データ処理、人間が制御する運用など、さまざまなリスクに対応。 |
 
 ## リソースとフィードバック
@@ -97,4 +97,4 @@ Commerce Upgrade Toolkitでは、[Upgrade Compatibility Tool](../upgrade-compati
 - [ツールキット設定ガイド](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md)
 - [ツールキットの問題を報告](https://github.com/adobe/commerce-upgrade-toolkit/issues)
 
-公開する問題には、顧客コード、認証情報、個人データ、機密情報を含めないでください。 [Adobeのセキュリティレポートチャネル ](https://helpx.adobe.com/security/alertus.html)を通じて、疑わしい脆弱性を報告します。
+公開する問題には、顧客コード、認証情報、個人データ、機密情報を含めないでください。 [Adobeのセキュリティレポートチャネル &#x200B;](https://helpx.adobe.com/security/alertus.html)を通じて、疑わしい脆弱性を報告します。
