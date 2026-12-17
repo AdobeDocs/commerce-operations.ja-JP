@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 80c04df5239b9635370f37ac3d130bf3917754e6
+source-git-commit: 0c3ad960ed181c21589429b2b3949a0ad9fa76d6
 workflow-type: tm+mt
 source-wordcount: '777'
 ht-degree: 0%
@@ -71,11 +71,11 @@ QPT v1.1.87には、次のパッチが含まれています。
 1. **ACP2E-5252**：特定のストアビューの製品を、権限が制限された管理者ユーザーとして保存すると、グローバルスコープでステータスが設定されていて変更されていなかったにもかかわらず、製品を無効にできる問題を修正しました。
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**：共有カタログを使用している顧客、特に大規模な商品カタログまたは多くの共有カタログの割り当てを持つ店舗で、カートへの商品の追加が遅くなる問題を修正します。
 1. **ACP2E-5278**: [!DNL Advanced Reporting]の大規模なデータセットの書き出しが失敗する問題を修正します。
+1. **[ACP2E-5375](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)**：同じデータベーステーブルのサブスクリプションに対する同時更新が、データベースのデッドロックまたは「トリガーが既に存在します」エラーで失敗する問題を修正します。
 1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)**：更新がアカウントフィールドのみを変更する場合でも、お客様の保存されたアドレス数が増えるにつれてupdateCustomerV2 GraphQLの突然変異が応答に時間がかかる問題を修正しました。
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**：税率を作成または編集する際にPHP 8.5非推奨エラーが表示される問題を修正します。
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: APIを介して部分的な顧客アカウントを更新すると、これらの属性がリクエストに含まれていない場合でも、顧客属性がデフォルト値でリセットされる問題を修正しました。
 1. **[ACP2E-5367](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)**：顧客セグメントに一致するゲスト訪問者が不要なフルページキャッシュの断片化を引き起こす問題を修正します。
-1. **ACP2E-5375**：同じデータベーステーブルのサブスクリプションに対する同時更新が、データベースのデッドロックまたは&#x200B;*トリガーが既に存在する* エラーで失敗する可能性がある問題を修正します。
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**：変数を含む電子メールテンプレートをプレビューするとエラーが発生する問題を修正します。
 1. **ACP2E-5390**: URL キーの変更後の古いストアビューのURL パス、URL キーを&#x200B;**[!UICONTROL Use Default Value]**&#x200B;にリセットする際の不正なURL パス更新、URLの再書き込みが多いストア内のカテゴリを移動する際のエラー、移動されたカテゴリとそのサブカテゴリのURL パス再計算の欠落など、カテゴリ URL管理に関する問題を修正しました。
 1. **ACP2E-5326**：親カテゴリのURL キーをストアビューのデフォルト値に戻すと、サブカテゴリ URL パスがすべてのストアビューで使用される値に一致する場合でも、サブカテゴリに独自のURL キーが上書きされない問題を修正しました。
