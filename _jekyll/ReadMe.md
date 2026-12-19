@@ -1,7 +1,7 @@
 ---
-source-git-commit: d02d269fd7ceb987c8f1fe5c0d809778b105e0c6
+source-git-commit: 8c2adee2e55901fbdd48a972d9df42b0939c3612
 workflow-type: tm+mt
-source-wordcount: '1014'
+source-wordcount: '1032'
 ht-degree: 0%
 ---
 # 概要
@@ -45,13 +45,13 @@ whatsnew_consolidated:
   projects:
     - repo: commerce-operations.en
       title: Adobe Commerce operational guides
-      website: https://experienceleague.adobe.com/ja/docs/commerce-operations/operational-guides/home
+      website: https://experienceleague.adobe.com/en/docs/commerce-operations/operational-guides/home
     - repo: commerce-webapi
       title: Adobe Commerce web APIs
       website: https://developer.adobe.com/commerce/webapi/
     - repo: commerce.en
       title: Adobe Commerce
-      website: https://experienceleague.adobe.com/ja/docs/commerce
+      website: https://experienceleague.adobe.com/en/docs/commerce
 ```
 
 エントリを移動してセクションの順序を変更します。 両方のプラットフォームからプロジェクトを自由に切り替えることができます。 `.en`で終わるリポジトリ名は、ExL ソースパス `help/_includes/templated/whats-new.md`を使用します。 その他のすべてのリポジトリは、開発サイトのソース パス `src/pages/_includes/templated/whats-new.md`を使用しています。
@@ -86,7 +86,7 @@ bundle exec rake whatsnew_feedback
 
 一致する行、重複、プレーンテキストのプロジェクト見出し、存在する場合はソース文、プロジェクトと行の順序は変更されません。 一致するエントリがないプロジェクトは省略されます。 何も一致しない場合、出力には1つの全体的なノーフィードバックメッセージが含まれます。
 
-入力は既に存在している必要があります。 更新する場合は、`bundle exec rake whatsnew_consolidated`を個別に実行します。 フィードバックタスクは、リモートコンテンツの取得、プロジェクト設定の読み取り、入力の再生成を行いません。
+入力は既に存在し、UTF-8 エンコーディングを使用している必要があります。 タスクは、Rubyのデフォルトエンコーディングに関係なく、UTF-8として明示的に読み取ります。 更新する場合は、`bundle exec rake whatsnew_consolidated`を個別に実行します。 フィードバックタスクは、リモートコンテンツの取得、プロジェクト設定の読み取り、入力の再生成を行いません。
 
 入力が見つからないか、形式が正しくない場合は、既存のフィルターされたインクルードを置き換えずにタスクに失敗します。 入力ファイルは変更されず、フィルタリングされた出力はアトミックにパブリッシュされます。
 
