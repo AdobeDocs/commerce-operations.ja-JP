@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 81004b66138185cccf07fd502a770cd30f33e9ad
 workflow-type: tm+mt
-source-wordcount: '221'
+source-wordcount: '263'
 ht-degree: 0%
 ---
 # [!DNL Upgrade Compatibility Tool]関連ツール
@@ -35,3 +35,5 @@ ht-degree: 0%
   >[!DNL AmpersandHQ]はAdobe公式ツールではありません。
 
 - **[!DNL Quality Patches Tool]**: Adobe Commerceの高品質なパッチを配信するコマンドラインツール。 詳しくは、[[!DNL Quality patches tool]  ユーザーガイド &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ja){target="_blank"}を参照してください。
+
+- **Commerce Upgrade Toolkit**:Adobe Commerce on cloud infrastructure （PaaS）をアップグレードするためのAI ガイド付きワークフロー。 [!DNL Upgrade Compatibility Tool] （UCT）結果を使用して、アップグレード評価、計画、開発者が承認した変更をサポートします。現在ベータ版で利用可能です。 詳しくは、[Commerce Upgrade Toolkitの概要](../commerce-upgrade-toolkit/overview.md)を参照してください。

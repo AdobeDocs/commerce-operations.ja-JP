@@ -3,18 +3,17 @@ source-git-commit: ad378db06a034877b456c2cc2bdf491e40dc2258
 workflow-type: tm+mt
 source-wordcount: '96'
 ht-degree: 0%
-
 ---
-# クラウド用 PHP 拡張機能
+# クラウド向けPHP拡張機能
 
 <table style="table-layout:auto">
     <thead>
       <tr>
         <th>
-            デフォルトの拡張機能
+            既定の拡張機能
         </th>
         <th>
-            アンインストールできないインストール済み拡張機能
+            アンインストールできないインストール済みの拡張機能
         </th>
         <th>
             必要に応じてインストールおよびアンインストールできる拡張機能
@@ -26,7 +25,7 @@ ht-degree: 0%
             <td>
                 bcmath<br>
                 bz2<br>
-                カレンダー <br>
+                カレンダー<br>
                 exif<br>
                 gd<br>
                 gettext<br>
@@ -36,28 +35,28 @@ ht-degree: 0%
                 opcache<br>
                 pcntl<br>
                 pdo_mysql<br>
-                反射 <br>
+                リフレクション<br>
                 soap<br>
-                ソケット <br>
+                ソケット<br>
                 SPL<br>
-                標準 <br>
-                スウール <br>
+                標準<br>
+                スプール<br>
                 sysvmsg<br>
-                システムの設定 <br>
+                sysvsem<br>
                 sysvshm<br>
-                郵便番号 <br>
-                zlib<br>
+                zip<br>
+                ズリブ<br>
             </td>
             <td>
                 ctype<br>
                 curl<br>
-                日付 <br>
+                日付<br>
                 dba<br>
                 dom<br>
                 fileinfo<br>
-                フィルター <br>
+                フィルター<br>
                 ftp<br>
-                hash<br>
+                ハッシュ<br>
                 iconv<br>
                 json<br>
                 mbstring<br>
@@ -69,9 +68,9 @@ ht-degree: 0%
                 phar<br>
                 posix<br>
                 readline<br>
-                セッション <br>
+                セッション<br>
                 sqlite3<br>
-                tokenizer <br>
+                トークナイザー<br>
                 xml<br>
                 xmlreader<br>
                 xmlwriter<br>
@@ -84,20 +83,20 @@ ht-degree: 0%
                 imap<br>
                 ldap<br>
                 mailparse<br>
-                mcrypt<br>
+                mcrypto<br>
                 msgpack<br>
                 mysqli<br>
                 oauth<br>
                 pdo_mysql<br>
                 propro<br>
-                pspell<br>
-                グラフ <br>
-                コード <br>
+                スペル<br>
+                raphf<br>
+                リコード<br>
                 redis<br>
-                shmop ソケット <br>
-                ナトリウム <br>
+                shmop ソケット<br>
+                ナトリウム<br>
                 ssh2<br>
-                ティディ <br>
+                tidy<br>
                 xdebug<br>
                 xmlrpc<br>
                 xsl<br>

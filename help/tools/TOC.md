@@ -4,9 +4,9 @@ user-guide-description: Adobe Commerceで使用できるさまざまなツール
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
+source-git-commit: afa2e0fb9caca6f59dd3b335d1e5dfdd78a42bee
 workflow-type: tm+mt
-source-wordcount: '11876'
+source-wordcount: '12053'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,18 @@ ht-degree: 0%
       - [ACP2E-5050：管理者にRMAを表示または保存すると、アクションログレポートにRMA番号が表示されない](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [概要： [!DNL Quality Patches Tool]  （QPT） v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5498:GraphQLのアドレスリクエストが、電話を表示がオプションの場合、電話番号なしで拒否される](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)
+      - [ACP2E-5390: URL キーの変更と、URLの書き換えが多いストア内の移動カテゴリに関するカテゴリ URL管理の問題](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)
+      - [ACP2E-3493：期限切れの永続的な引用符がpersistent_clear_expired cron ジョブでクリアされない](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)
+      - [ACP2E-5252：制限付き管理者ユーザーがストアビューの変更を保存すると、製品ステータスが予期せず変更される](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)
+      - [ACP2E-5375：同時サブスクリプション更新でデータベースのデッドロックまたは「トリガーが既に存在します」エラーが発生する](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)
+      - [ACP2E-5240：注文時にエラーが発生した後、在庫予約がクリアされない](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)
+      - [ACP2E-5441：カタログと送料が表示される場合、GraphQLの商品価格が税抜きで返される（税込）](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)
+      - [ACP2E-5532：多くの顧客セグメントとセグメントベースのカート価格ルールで、GraphQLのカート運用が遅い](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)
+      - [ACP2E-5477：カテゴリ権限が同時に処理されている間に共有カタログを更新すると、待機タイムアウトがロックされる](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)
+      - [ACP2E-5547: ストア ビューの属性が空の場合、カタログ価格ルールが製品価格を0に下げる](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)
+      - [ACP2E-5167：設定が変更されていない場合、Customer Grid インデクサートリガーがデプロイメントで完全にインデックスを再作成する](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)
+      - [AC-15054：現在のweb サイトに割り当てられていない製品をカートに追加して購入できる](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054.md)
       - [ACP2E-5367：顧客セグメントに一致するゲスト訪問者のフルページキャッシュの断片化](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)
       - [ACP2E-5346：顧客のアドレス数が増えるほど、UpdateCustomerV2の突然変異応答時間が増加する](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)
       - [ACP2E-5457：同時注文処理中にチェックアウトが失敗し、在庫の管理が無効になる](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)

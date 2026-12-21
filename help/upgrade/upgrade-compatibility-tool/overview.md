@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 81004b66138185cccf07fd502a770cd30f33e9ad
 workflow-type: tm+mt
-source-wordcount: '349'
+source-wordcount: '390'
 ht-degree: 0%
 ---
 # ガイド概要
@@ -35,6 +35,8 @@ ht-degree: 0%
 - スタンドアロンの[&#x200B; コマンドラインインターフェイス &#x200B;](../upgrade-compatibility-tool/run.md) ツールとして。 使用可能なコマンドの完全なリストについては、[`bin/uct` リファレンス &#x200B;](../../tools/reference/uct.md)を参照してください。
 - [!DNL Upgrade Compatibility Tool]を[[!DNL Site-Wide Analysis Tool]](../upgrade-compatibility-tool/integrate-analysis-tool.md)と統合しています。
 - [Magento PHPStorm プラグイン &#x200B;](../upgrade-compatibility-tool/run-configuration-phpstorm-plugin.md)内の実行設定。
+
+クラウド インフラストラクチャ （PaaS）上のAdobe CommerceのAI ガイド付きアップグレードについては、現在ベータ版で利用可能な[Commerce Upgrade Toolkit](../commerce-upgrade-toolkit/overview.md)を使用してください。 このツールキットでは、[!DNL Upgrade Compatibility Tool] （UCT）の結果を使用して、アップグレード評価、計画、開発者が承認した変更をサポートします。 置き換えるのではなく、UCTを補完します。
 
 ## ワークフロー
 
