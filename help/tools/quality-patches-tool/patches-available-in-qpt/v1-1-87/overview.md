@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 4581d847111c1453ea0b7cb6c0611e07e4f2030c
+source-git-commit: 3523bdf621da1cf49e0754fe8ecaa71faef5f29d
 workflow-type: tm+mt
-source-wordcount: '756'
+source-wordcount: '758'
 ht-degree: 0%
 ---
 # 概要：[!DNL Quality Patches Tool] （QPT） v1.1.87
@@ -67,10 +67,10 @@ ht-degree: 0%
 QPT v1.1.87には、次のパッチが含まれています。
 
 1. **AC-17867**:Adobe Commerce 2.4.9へのアップグレード後、従来の[!DNL Redis]、[!DNL Valkey]、ファイル、およびL1/L2 キャッシュ設定が機能しなくなる問題を修正します。
+1. **[ACP2E-5278](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)**：高度なレポート用の大規模なデータセットの書き出しが失敗する問題を修正します。
 1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)**：構成が変更されていない場合でも、デプロイメント中に[!DNL Customer Grid] インデクサーが無効になり、不要な完全なインデックス再作成がトリガーされる問題を修正します。
 1. **[ACP2E-5252](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)**：特定のストアビューの製品を、権限が制限された管理者ユーザーとして保存すると、そのステータスが&#x200B;**[!UICONTROL Global]** スコープで設定されていて変更されていなかったにもかかわらず、製品を無効にできる問題を修正しました。
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**：共有カタログを使用している顧客、特に大規模な商品カタログまたは多くの共有カタログの割り当てを持つ店舗で、カートへの商品の追加が遅くなる問題を修正します。
-1. **ACP2E-5278**: [!DNL Advanced Reporting]の大規模なデータセットの書き出しが失敗する問題を修正します。
 1. **[ACP2E-5375](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)**：同じデータベーステーブルのサブスクリプションに対する同時更新が、データベースのデッドロックまたは「トリガーが既に存在します」エラーで失敗する問題を修正します。
 1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)**：更新がアカウントフィールドのみを変更する場合でも、お客様の保存されたアドレス数が増えるにつれてupdateCustomerV2 GraphQLの突然変異が応答に時間がかかる問題を修正しました。
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**：税率を作成または編集する際にPHP 8.5非推奨エラーが表示される問題を修正します。
