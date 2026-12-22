@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 3523bdf621da1cf49e0754fe8ecaa71faef5f29d
+source-git-commit: c6dcb7684c4f5b297372dd00c77de314893f2c84
 workflow-type: tm+mt
-source-wordcount: '758'
+source-wordcount: '768'
 ht-degree: 0%
 ---
 # 概要：[!DNL Quality Patches Tool] （QPT） v1.1.87
@@ -79,7 +79,7 @@ QPT v1.1.87には、次のパッチが含まれています。
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**：変数を含む電子メールテンプレートをプレビューするとエラーが発生する問題を修正します。
 1. **[ACP2E-5390](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)**: URL キーの変更後の古いストアビューのURL パス、URL キーを&#x200B;**[!UICONTROL Use Default Value]**&#x200B;にリセットする際の不正なURL パス更新、URLの再書き込みが多いストア内のカテゴリを移動する際のエラー、移動されたカテゴリとそのサブカテゴリのURL パス再計算の欠落など、カテゴリ URL管理に関する問題を修正しました。
 1. **ACP2E-5326**：親カテゴリのURL キーをストアビューのデフォルト値に戻すと、サブカテゴリ URL パスがすべてのストアビューで使用される値に一致する場合でも、サブカテゴリに独自のURL キーが上書きされない問題を修正しました。
-1. **ACP2E-5411**：企業ユーザーのアクティブなアクセストークンが、アカウント情報を保存すると予期せず取り消される問題を修正します。
+1. **[ACP2E-5411](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)**：会社に割り当てられていない顧客のアカウント情報を保存すると、B2B web サイト上の顧客のアクティブなアクセス トークンが予期せず取り消される問題を修正します。
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**: **[!UICONTROL Display Product Prices in Catalog]**&#x200B;と&#x200B;**[!UICONTROL Display Shipping Amount]**&#x200B;の両方が`Including Tax`に設定されている場合に、GraphQLの商品価格が税金なしで返される問題を修正します。
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**：共有カタログを更新すると、カテゴリ権限が同時に処理されるときにロックの待機タイムアウトが発生する問題を修正します。
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**：同時注文処理中に&#x200B;**[!UICONTROL Manage Stock]**&#x200B;が無効になっている場合に、顧客が製品のチェックアウトを完了できない問題を修正します。
