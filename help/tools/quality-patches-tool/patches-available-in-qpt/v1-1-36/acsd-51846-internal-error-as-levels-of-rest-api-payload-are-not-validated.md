@@ -20,9 +20,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-18
+source-git-commit: ac422b32b3f7ae6980aef7a4f9f136ef23018701
 workflow-type: tm+mt
-source-wordcount: '366'
+source-wordcount: '307'
 ht-degree: 0%
 ---
 # ACSD-51846: [!DNL REST API] ペイロードレベルが検証されていないため、内部エラーが発生する
@@ -39,9 +40,7 @@ ACSD-51846 パッチは、[!DNL REST API] ペイロードのすべてのレベ�
 
 * Adobe Commerce（すべてのデプロイメント方法） 2.4.3-p2 - 2.4.5-p4
 
->[!NOTE]
->
->このパッチは、新しい[!DNL Quality Patches Tool] リリースを含む他のバージョンに適用される可能性があります。 パッチがAdobe Commerceのバージョンと互換性があるかどうかを確認するには、`magento/quality-patches` パッケージを最新バージョンに更新し、[[!DNL Quality Patches Tool]：パッチの検索ページ &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ja)で互換性を確認します。 パッチ IDを検索キーワードとして使用して、パッチを検索します。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## イシュー
 

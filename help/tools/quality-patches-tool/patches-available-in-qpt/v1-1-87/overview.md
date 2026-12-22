@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: afa2e0fb9caca6f59dd3b335d1e5dfdd78a42bee
+source-git-commit: 4581d847111c1453ea0b7cb6c0611e07e4f2030c
 workflow-type: tm+mt
-source-wordcount: '758'
+source-wordcount: '756'
 ht-degree: 0%
 ---
 # 概要：[!DNL Quality Patches Tool] （QPT） v1.1.87
@@ -83,7 +83,7 @@ QPT v1.1.87には、次のパッチが含まれています。
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**: **[!UICONTROL Display Product Prices in Catalog]**&#x200B;と&#x200B;**[!UICONTROL Display Shipping Amount]**&#x200B;の両方が`Including Tax`に設定されている場合に、GraphQLの商品価格が税金なしで返される問題を修正します。
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**：共有カタログを更新すると、カテゴリ権限が同時に処理されるときにロックの待機タイムアウトが発生する問題を修正します。
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**：同時注文処理中に&#x200B;**[!UICONTROL Manage Stock]**&#x200B;が無効になっている場合に、顧客が製品のチェックアウトを完了できない問題を修正します。
-1. **ACP2E-5496**：交渉可能な見積の注文概要で、チェックアウトで交渉済みの$0.00の配送料ではなく、元の配送料が表示される問題を修正します。
+1. **[ACP2E-5496](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)**：交渉可能な見積もりに対して、**[!UICONTROL Order Summary]**&#x200B;で交渉済みの$0.00の配送金額ではなく、チェックアウトによって元の配送料が表示される問題を修正します。
 1. **[ACP2E-5498](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)**: **[!UICONTROL Show Telephone]**&#x200B;が&#x200B;*オプション*&#x200B;に設定されている場合でも、GraphQLがカートに請求先住所または配送先住所を設定するリクエストを電話番号を省略すると拒否する問題を修正しました。
 1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**：必要な変更ログテーブルが見つからないというエラーが発生して、**[!UICONTROL Update on Save]**&#x200B;から&#x200B;**[!UICONTROL Update by Schedule]**&#x200B;へのインデクサーの切り替えに失敗する問題を修正します。
 1. **ACP2E-5522**: `X-Adobe-Company` ヘッダーがリクエストに含まれている場合、`updateCustomerV2` GraphQLの突然変異がデフォルト以外のweb サイトのお客様のカスタム属性値を保存しない問題を修正しました。

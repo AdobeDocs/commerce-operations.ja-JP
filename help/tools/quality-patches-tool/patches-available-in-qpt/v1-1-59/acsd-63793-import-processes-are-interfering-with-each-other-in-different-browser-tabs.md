@@ -19,9 +19,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-18
+source-git-commit: ac422b32b3f7ae6980aef7a4f9f136ef23018701
 workflow-type: tm+mt
-source-wordcount: '389'
+source-wordcount: '330'
 ht-degree: 0%
 ---
 # ACSD-63793：読み込みプロセスが異なるブラウザータブで互いに干渉する
@@ -38,9 +39,7 @@ ACSD-63793 パッチは、読み込みプロセスが異なるブラウザータ
 
 * Adobe Commerce（すべてのデプロイメント方法） 2.4.6 - 2.4.7-p3
 
->[!NOTE]
->
->このパッチは、新しい[!DNL Quality Patches Tool] リリースを含む他のバージョンに適用される可能性があります。 パッチがAdobe Commerceのバージョンと互換性があるかどうかを確認するには、`magento/quality-patches` パッケージを最新バージョンに更新し、[[!DNL Quality Patches Tool]：パッチの検索ページ &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=ja)で互換性を確認します。 パッチ IDを検索キーワードとして使用して、パッチを検索します。
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## イシュー
 
@@ -51,7 +50,7 @@ ACSD-63793 パッチは、読み込みプロセスが異なるブラウザータ
 1. **[!UICONTROL System]** > **[!UICONTROL Data Transfer]** > **[!UICONTROL Import]**&#x200B;に移動します。
 1. **[!UICONTROL Entity Type]**&#x200B;を&#x200B;*[!UICONTROL Customers and Addresses]（単一ファイル）*&#x200B;に設定します。
 1. **[!UICONTROL Import Behavior]**&#x200B;を&#x200B;*[!UICONTROL Add/Update]*&#x200B;に設定します。
-1. インポートする有効なファイルを選択してください。
+1. Select インポートする有効なファイル。
 1. 「**[!UICONTROL Check Data]**」ボタンをクリックします。
 1. このタブを開いたままにします。
 1. 新しいタブを開き、無効なデータを含むファイルで手順を繰り返します（例えば、異なる顧客に対して2つの同一のメール）。
