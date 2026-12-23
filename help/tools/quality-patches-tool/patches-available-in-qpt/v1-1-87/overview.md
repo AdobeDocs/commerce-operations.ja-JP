@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 2ec09b6aa5e5499b4867d0f1eedf9b91bbc78c2c
+source-git-commit: 454e2b0535f57e49bc93f769ad9775078dc291b9
 workflow-type: tm+mt
 source-wordcount: '762'
 ht-degree: 0%
@@ -90,7 +90,7 @@ QPT v1.1.87には、次のパッチが含まれています。
 1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)**：多くのお客様セグメントと、お客様セグメントに基づくカート価格ルールの割引が多い店舗で、GraphQLのカート操作が遅く応答し、対象となる商品がカートに追加されたりカートから削除されたりすると更新されない問題を修正します。
 1. **[ACP2E-3493](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)**: `persistent_clear_expired` cron ジョブの実行時に、期限切れの永続的な引用符がクリアされない問題を修正します。
 1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)**: ストアビューに対してプロダクト属性が明示的に空の場合に、カタログ価格ルールによって製品の価格がゼロに減少する問題を修正します。
-1. **ACP2E-5550**: ルールの優先順位が同じである場合に、設定可能な製品バリエーションで、一致するすべてのカタログ価格ルールの割引を受け取ることができない問題を修正します。
+1. **[ACP2E-5550](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5550.md)**: ルールの優先順位が同じである場合に、設定可能な製品バリエーションで、一致するすべてのカタログ価格ルールの割引を受け取ることができない問題を修正します。
 1. **[ACP2E-5240](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)**：注文処理中にエラーが発生した場合に、一部の在庫予約がクリアされない問題を修正します。
 1. **[AC-15054](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054.md)**：現在のweb サイトに割り当てられていない製品を引き続きカートに追加して購入できる問題を修正します。
 
