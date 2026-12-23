@@ -4,9 +4,9 @@ user-guide-description: Adobe Commerceで使用できるさまざまなツール
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 66bbbc74aacce94657475038712ec07d19b6bc08
+source-git-commit: 454e2b0535f57e49bc93f769ad9775078dc291b9
 workflow-type: tm+mt
-source-wordcount: '12085'
+source-wordcount: '12129'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,8 @@ ht-degree: 0%
       - [ACP2E-5050：管理者にRMAを表示または保存すると、アクションログレポートにRMA番号が表示されない](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [概要： [!DNL Quality Patches Tool]  （QPT） v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5550：ルールの優先順位が同じ場合、設定可能な製品バリエーションがカタログ価格ルールの割引に一致しない](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5550.md)
+      - [ACP2E-5326：親カテゴリ [!UICONTROL URL Key]を[!UICONTROL Use Default Value]にリセットしても、サブカテゴリ URL パスが上書きされたままになる](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5326.md)
       - [AC-17867：従来のキャッシュとSymfony L2 キャッシュの下位互換性](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-17867.md)
       - [ACP2E-5411：会社が有効になっているときにアカウント情報を保存すると、顧客アクセストークンが失効する](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)
       - [ACP2E-5278：高度なレポートから大規模なデータセットをエクスポートできない](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)
