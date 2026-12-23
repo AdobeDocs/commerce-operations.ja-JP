@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 454e2b0535f57e49bc93f769ad9775078dc291b9
+source-git-commit: 3cb863f133cbdccd30a7db873c9aa2d159e6ffcb
 workflow-type: tm+mt
 source-wordcount: '762'
 ht-degree: 0%
@@ -86,7 +86,7 @@ QPT v1.1.87には、次のパッチが含まれています。
 1. **[ACP2E-5496](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)**：交渉可能な見積もりに対して、**[!UICONTROL Order Summary]**&#x200B;で交渉済みの$0.00の配送金額ではなく、チェックアウトによって元の配送料が表示される問題を修正します。
 1. **[ACP2E-5498](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)**: **[!UICONTROL Show Telephone]**&#x200B;が&#x200B;*オプション*&#x200B;に設定されている場合でも、GraphQLがカートに請求先住所または配送先住所を設定するリクエストを電話番号を省略すると拒否する問題を修正しました。
 1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**：必要な変更ログテーブルが見つからないというエラーが発生して、**[!UICONTROL Update on Save]**&#x200B;から&#x200B;**[!UICONTROL Update by Schedule]**&#x200B;へのインデクサーの切り替えに失敗する問題を修正します。
-1. **ACP2E-5522**: `X-Adobe-Company` ヘッダーがリクエストに含まれている場合、`updateCustomerV2` GraphQLの突然変異がデフォルト以外のweb サイトのお客様のカスタム属性値を保存しない問題を修正しました。
+1. **[ACP2E-5522](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5522.md)**: `X-Adobe-Company` ヘッダーがリクエストに含まれている場合、`updateCustomerV2` GraphQLの突然変異がデフォルト以外のweb サイトのお客様のカスタム属性値を保存しない問題を修正しました。
 1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)**：多くのお客様セグメントと、お客様セグメントに基づくカート価格ルールの割引が多い店舗で、GraphQLのカート操作が遅く応答し、対象となる商品がカートに追加されたりカートから削除されたりすると更新されない問題を修正します。
 1. **[ACP2E-3493](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)**: `persistent_clear_expired` cron ジョブの実行時に、期限切れの永続的な引用符がクリアされない問題を修正します。
 1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)**: ストアビューに対してプロダクト属性が明示的に空の場合に、カタログ価格ルールによって製品の価格がゼロに減少する問題を修正します。
