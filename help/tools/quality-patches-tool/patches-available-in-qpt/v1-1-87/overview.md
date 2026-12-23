@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: c6dcb7684c4f5b297372dd00c77de314893f2c84
+source-git-commit: 66bbbc74aacce94657475038712ec07d19b6bc08
 workflow-type: tm+mt
 source-wordcount: '768'
 ht-degree: 0%
@@ -66,7 +66,7 @@ ht-degree: 0%
 
 QPT v1.1.87には、次のパッチが含まれています。
 
-1. **AC-17867**:Adobe Commerce 2.4.9へのアップグレード後、従来の[!DNL Redis]、[!DNL Valkey]、ファイル、およびL1/L2 キャッシュ設定が機能しなくなる問題を修正します。
+1. **[AC-17867](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-17867.md)**:Adobe Commerce 2.4.9へのアップグレード後、従来の[!DNL Redis]、[!DNL Valkey]、ファイル、およびL1/L2 キャッシュ設定が機能しなくなる問題を修正します。
 1. **[ACP2E-5278](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)**：高度なレポート用の大規模なデータセットの書き出しが失敗する問題を修正します。
 1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)**：構成が変更されていない場合でも、デプロイメント中に[!DNL Customer Grid] インデクサーが無効になり、不要な完全なインデックス再作成がトリガーされる問題を修正します。
 1. **[ACP2E-5252](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)**：特定のストアビューの製品を、権限が制限された管理者ユーザーとして保存すると、そのステータスが&#x200B;**[!UICONTROL Global]** スコープで設定されていて変更されていなかったにもかかわらず、製品を無効にできる問題を修正しました。
